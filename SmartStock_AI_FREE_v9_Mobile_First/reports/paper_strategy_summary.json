@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-01T18:05:57.865176+00:00",
+  "generated_utc": "2026-12-02T23:22:44.983104+00:00",
   "engine": "10.8-strategy-rules-v1",
   "paper_only": true,
   "total_logged": 14,
-  "pending": 7,
-  "settled": 7,
+  "pending": 4,
+  "settled": 10,
   "invalidated": 0,
-  "win_rate_pct": 28.57,
+  "win_rate_pct": 30.0,
   "win_rate_wilson95_pct": [
-    8.2,
-    64.1
+    10.8,
+    60.3
   ],
-  "average_net_return_pct": -3.185,
-  "average_net_after_0_6pct_cost": -3.485,
+  "average_net_return_pct": -1.844,
+  "average_net_after_0_6pct_cost": -2.144,
   "by_strategy": {
     "breakout": {
       "settled": 2,
@@ -20,14 +20,14 @@
       "average_net_pct": -5.571
     },
     "pullback": {
-      "settled": 5,
-      "positive": 2,
-      "average_net_pct": -2.231
+      "settled": 6,
+      "positive": 3,
+      "average_net_pct": -0.142
     },
     "rebound": {
-      "settled": 0,
+      "settled": 2,
       "positive": 0,
-      "average_net_pct": null
+      "average_net_pct": -3.221
     }
   },
   "by_symbol": {
@@ -44,16 +44,16 @@
       "positive_rate_pct": null
     },
     "MSFT": {
-      "settled": 4,
-      "pending": 2,
-      "average_net_pct": -5.224,
+      "settled": 6,
+      "pending": 0,
+      "average_net_pct": -4.556,
       "positive_rate_pct": 0.0
     },
     "TSLA": {
-      "settled": 1,
-      "pending": 2,
-      "average_net_pct": -1.974,
-      "positive_rate_pct": 0.0
+      "settled": 2,
+      "pending": 1,
+      "average_net_pct": 4.165,
+      "positive_rate_pct": 50.0
     }
   },
   "drift_warning": null,
@@ -62,5 +62,5 @@
   "new_candidates": 0,
   "tracked_symbols": 6,
   "errors": [],
-  "last_checked_day_utc": "2026-12-01"
+  "last_checked_day_utc": "2026-12-02"
 }
