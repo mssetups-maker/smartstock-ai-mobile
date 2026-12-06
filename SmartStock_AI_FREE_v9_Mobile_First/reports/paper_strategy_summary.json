@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-05T09:47:11.495037+00:00",
+  "generated_utc": "2026-12-06T09:28:48.413039+00:00",
   "engine": "10.8-strategy-rules-v1",
   "paper_only": true,
   "total_logged": 14,
-  "pending": 3,
-  "settled": 11,
+  "pending": 2,
+  "settled": 12,
   "invalidated": 0,
-  "win_rate_pct": 36.36,
+  "win_rate_pct": 33.33,
   "win_rate_wilson95_pct": [
-    15.2,
-    64.6
+    13.8,
+    60.9
   ],
-  "average_net_return_pct": -0.697,
-  "average_net_after_0_6pct_cost": -0.997,
+  "average_net_return_pct": -0.852,
+  "average_net_after_0_6pct_cost": -1.152,
   "by_strategy": {
     "breakout": {
       "settled": 2,
@@ -20,9 +20,9 @@
       "average_net_pct": -5.571
     },
     "pullback": {
-      "settled": 6,
+      "settled": 7,
       "positive": 3,
-      "average_net_pct": -0.142
+      "average_net_pct": -0.489
     },
     "rebound": {
       "settled": 3,
@@ -32,10 +32,10 @@
   },
   "by_symbol": {
     "AAPL": {
-      "settled": 2,
-      "pending": 1,
-      "average_net_pct": 0.286,
-      "positive_rate_pct": 100.0
+      "settled": 3,
+      "pending": 0,
+      "average_net_pct": -0.665,
+      "positive_rate_pct": 66.7
     },
     "CRWV": {
       "settled": 1,
@@ -60,12 +60,7 @@
   "assessment": "최소 20건 미만: 성적 판단 유보",
   "limitations": "모의 단일 거래 사례의 단순 평균. 포트폴리오 수익률 아님; 시세 지연/수정/배당/분할/체결오차 주의",
   "new_candidates": 0,
-  "tracked_symbols": 5,
-  "errors": [
-    {
-      "symbol": "AAPL",
-      "error": "가격 데이터 결측 또는 OHLC 관계 오류; 모의매매 분석 제외"
-    }
-  ],
-  "last_checked_day_utc": "2026-12-05"
+  "tracked_symbols": 6,
+  "errors": [],
+  "last_checked_day_utc": "2026-12-06"
 }
