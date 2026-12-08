@@ -1,10 +1,10 @@
 {
   "check_version": "11.2.0",
-  "timestamp_utc": "2026-12-08T12:23:23.907971+00:00",
+  "timestamp_utc": "2026-12-08T16:43:00.517473+00:00",
   "installation_status": "ok",
   "last_run_status": "partial",
   "last_run_version": "11.2.0",
-  "health_age_hours": 0.02,
+  "health_age_hours": 4.35,
   "status": "partial",
   "errors": [],
   "local_missing": [],
