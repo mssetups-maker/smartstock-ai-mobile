@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-07T10:31:59.365523+00:00",
+  "generated_utc": "2026-12-08T12:22:14.379543+00:00",
   "engine": "10.8-strategy-rules-v1",
   "paper_only": true,
-  "total_logged": 14,
-  "pending": 2,
+  "total_logged": 16,
+  "pending": 4,
   "settled": 12,
   "invalidated": 0,
   "win_rate_pct": 33.33,
@@ -33,7 +33,7 @@
   "by_symbol": {
     "AAPL": {
       "settled": 3,
-      "pending": 0,
+      "pending": 2,
       "average_net_pct": -0.665,
       "positive_rate_pct": 66.7
     },
@@ -59,8 +59,13 @@
   "drift_warning": null,
   "assessment": "최소 20건 미만: 성적 판단 유보",
   "limitations": "모의 단일 거래 사례의 단순 평균. 포트폴리오 수익률 아님; 시세 지연/수정/배당/분할/체결오차 주의",
-  "new_candidates": 0,
-  "tracked_symbols": 6,
-  "errors": [],
-  "last_checked_day_utc": "2026-12-07"
+  "new_candidates": 2,
+  "tracked_symbols": 5,
+  "errors": [
+    {
+      "symbol": "MSFT",
+      "error": "가격 데이터 결측 또는 OHLC 관계 오류; 모의매매 분석 제외"
+    }
+  ],
+  "last_checked_day_utc": "2026-12-08"
 }

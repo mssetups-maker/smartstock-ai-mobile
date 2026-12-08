@@ -1,54 +1,65 @@
 {
-  "timestamp_utc": "2026-12-07T10:31:59.365523+00:00",
-  "status": "ok",
-  "new_candidates": 0,
+  "timestamp_utc": "2026-12-08T12:22:14.379543+00:00",
+  "status": "partial",
+  "new_candidates": 4,
   "current_candidates": 4,
-  "tracked_symbols": 6,
-  "total_logged": 55,
-  "newly_evaluated_horizons": 0,
-  "evaluated_5": 46,
-  "evaluated_21": 17,
-  "errors": [],
+  "tracked_symbols": 5,
+  "total_logged": 59,
+  "newly_evaluated_horizons": 5,
+  "evaluated_5": 48,
+  "evaluated_21": 20,
+  "errors": [
+    {
+      "symbol": "MSFT",
+      "error": "고가/저가가 잘못된 캔들이 있습니다."
+    }
+  ],
   "by_symbol": {
-    "TSLA": [],
-    "NVDA": [
+    "TSLA": [
       {
-        "kind": "2파 저점",
+        "kind": "C파 저점",
         "status": "관찰 구간",
         "invalidated": false,
         "confirmed": false,
-        "zone_low": 134.34328,
-        "zone_high": 147.76383,
-        "observed_low": 136.50999,
-        "observed_low_date": "2026-12-04",
+        "zone_low": 281.30253,
+        "zone_high": 357.38254,
+        "observed_low": 344.32999,
+        "observed_low_date": "2026-11-20",
         "confirmed_asof": null,
-        "latest_price": 138.81,
-        "invalidation": 124.30133,
-        "reevaluate": null,
+        "latest_price": 368.12,
+        "invalidation": null,
+        "reevaluate": 252.23996,
         "anchors": [
           {
-            "label": "0 (시작)",
-            "date": "2026-11-20",
-            "price": 124.30133,
-            "position": 2504
+            "label": "A 시작",
+            "date": "2026-11-02",
+            "price": 414.23001,
+            "position": 2487
           },
           {
-            "label": "1 (상승 고점)",
-            "date": "2026-11-23",
-            "price": 171.22633,
-            "position": 2505
+            "label": "A 저점",
+            "date": "2026-11-05",
+            "price": 338.14999,
+            "position": 2490
+          },
+          {
+            "label": "B 고점",
+            "date": "2026-11-13",
+            "price": 404.39999,
+            "position": 2496
           }
         ],
-        "entry_trigger": 152.33,
+        "entry_trigger": 424.57001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
-          "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",
-          "기준 저점 관측 136.51 (2026-12-04), 예상 구간 134.34~147.76",
+          "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",
+          "기준 저점 관측 344.33 (2026-11-20), 예상 구간 281.30~357.38",
           "후행 확정 지점은 좌우 스윙 민감도만큼의 캔들이 지난 후 확인하므로 저점 당일 확정할 수 없습니다."
         ],
         "research_only": true
       }
     ],
+    "NVDA": [],
     "CRWV": [
       {
         "kind": "Z파 저점",
@@ -60,7 +71,7 @@
         "observed_low": 37.4,
         "observed_low_date": "2026-11-25",
         "confirmed_asof": null,
-        "latest_price": 47.94,
+        "latest_price": 45.23,
         "invalidation": null,
         "reevaluate": -16.925,
         "anchors": [
@@ -95,7 +106,7 @@
             "position": 408
           }
         ],
-        "entry_trigger": 56.93,
+        "entry_trigger": 50.83,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "W-X-Y-X-Z 형태와 유사한 주요 스윙 골격. W/Y/Z 내부 ABC 확인 없이 진짜 삼중 지그재그로 확정 불가.",
@@ -108,7 +119,7 @@
     "AAPL": [
       {
         "kind": "2파 저점",
-        "status": "관찰 구간",
+        "status": "초기 반등 관찰",
         "invalidated": false,
         "confirmed": false,
         "zone_low": 332.73285,
@@ -116,7 +127,7 @@
         "observed_low": 340.56,
         "observed_low_date": "2026-11-20",
         "confirmed_asof": null,
-        "latest_price": 345.87,
+        "latest_price": 349.45999,
         "invalidation": 325.08299,
         "reevaluate": null,
         "anchors": [
@@ -124,16 +135,16 @@
             "label": "0 (시작)",
             "date": "2026-11-03",
             "price": 325.08299,
-            "position": 2491
+            "position": 2488
           },
           {
             "label": "1 (상승 고점)",
             "date": "2026-11-13",
             "price": 360.82999,
-            "position": 2499
+            "position": 2496
           }
         ],
-        "entry_trigger": 349.48999,
+        "entry_trigger": 350.92001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",
@@ -152,7 +163,7 @@
         "observed_low": 343.72,
         "observed_low_date": "2026-12-03",
         "confirmed_asof": null,
-        "latest_price": 345.87,
+        "latest_price": 349.45999,
         "invalidation": null,
         "reevaluate": 318.96002,
         "anchors": [
@@ -160,22 +171,22 @@
             "label": "A 시작",
             "date": "2026-11-13",
             "price": 360.82999,
-            "position": 2499
+            "position": 2496
           },
           {
             "label": "A 저점",
             "date": "2026-11-20",
             "price": 340.56,
-            "position": 2504
+            "position": 2501
           },
           {
             "label": "B 고점",
             "date": "2026-11-27",
             "price": 359.5,
-            "position": 2508
+            "position": 2505
           }
         ],
-        "entry_trigger": 349.48999,
+        "entry_trigger": 350.92001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",
@@ -185,7 +196,6 @@
         "research_only": true
       }
     ],
-    "MSFT": [],
     "QQQ": []
   },
   "note": "기간 종료 전 성적을 미리 계산하지 않습니다. 매수 주문 또는 체결 결과가 아닌 종가 대비 참고 수익률입니다."
