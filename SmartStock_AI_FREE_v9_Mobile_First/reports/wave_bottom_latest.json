@@ -1,12 +1,12 @@
 {
-  "timestamp_utc": "2026-12-09T13:37:43.921383+00:00",
+  "timestamp_utc": "2026-12-10T15:59:28.472707+00:00",
   "status": "ok",
   "new_candidates": 4,
   "current_candidates": 4,
   "tracked_symbols": 6,
-  "total_logged": 63,
+  "total_logged": 67,
   "newly_evaluated_horizons": 3,
-  "evaluated_5": 48,
+  "evaluated_5": 51,
   "evaluated_21": 23,
   "errors": [],
   "by_symbol": {
@@ -21,7 +21,7 @@
         "observed_low": 344.32999,
         "observed_low_date": "2026-11-20",
         "confirmed_asof": null,
-        "latest_price": 364.70001,
+        "latest_price": 349.01999,
         "invalidation": null,
         "reevaluate": 252.23996,
         "anchors": [
@@ -29,22 +29,22 @@
             "label": "A 시작",
             "date": "2026-11-02",
             "price": 414.23001,
-            "position": 2486
+            "position": 2485
           },
           {
             "label": "A 저점",
             "date": "2026-11-05",
             "price": 338.14999,
-            "position": 2489
+            "position": 2488
           },
           {
             "label": "B 고점",
             "date": "2026-11-13",
             "price": 404.39999,
-            "position": 2495
+            "position": 2494
           }
         ],
-        "entry_trigger": 371.60001,
+        "entry_trigger": 366.54001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",
@@ -58,7 +58,7 @@
     "CRWV": [
       {
         "kind": "Z파 저점",
-        "status": "관찰 구간",
+        "status": "초기 반등 관찰",
         "invalidated": false,
         "confirmed": false,
         "zone_low": 1e-05,
@@ -66,7 +66,7 @@
         "observed_low": 37.4,
         "observed_low_date": "2026-11-25",
         "confirmed_asof": null,
-        "latest_price": 44.87,
+        "latest_price": 46.94,
         "invalidation": null,
         "reevaluate": -16.925,
         "anchors": [
@@ -101,7 +101,7 @@
             "position": 408
           }
         ],
-        "entry_trigger": 47.11,
+        "entry_trigger": 46.41,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "W-X-Y-X-Z 형태와 유사한 주요 스윙 골격. W/Y/Z 내부 ABC 확인 없이 진짜 삼중 지그재그로 확정 불가.",
@@ -114,15 +114,15 @@
     "AAPL": [
       {
         "kind": "2파 저점",
-        "status": "후행 스윙 저점 확인",
+        "status": "관찰 구간",
         "invalidated": false,
-        "confirmed": true,
+        "confirmed": false,
         "zone_low": 332.73285,
         "zone_high": 342.95649,
         "observed_low": 340.56,
         "observed_low_date": "2026-11-20",
-        "confirmed_asof": "2026-12-08",
-        "latest_price": 354.04999,
+        "confirmed_asof": null,
+        "latest_price": 352.26999,
         "invalidation": 325.08299,
         "reevaluate": null,
         "anchors": [
@@ -130,16 +130,16 @@
             "label": "0 (시작)",
             "date": "2026-11-03",
             "price": 325.08299,
-            "position": 2487
+            "position": 2486
           },
           {
             "label": "1 (상승 고점)",
             "date": "2026-11-13",
             "price": 360.82999,
-            "position": 2495
+            "position": 2494
           }
         ],
-        "entry_trigger": 352.16,
+        "entry_trigger": 354.70001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",
@@ -158,7 +158,7 @@
         "observed_low": 343.72,
         "observed_low_date": "2026-12-03",
         "confirmed_asof": null,
-        "latest_price": 354.04999,
+        "latest_price": 352.26999,
         "invalidation": null,
         "reevaluate": 318.96002,
         "anchors": [
@@ -166,22 +166,22 @@
             "label": "A 시작",
             "date": "2026-11-13",
             "price": 360.82999,
-            "position": 2495
+            "position": 2494
           },
           {
             "label": "A 저점",
             "date": "2026-11-20",
             "price": 340.56,
-            "position": 2500
+            "position": 2499
           },
           {
             "label": "B 고점",
             "date": "2026-11-27",
             "price": 359.5,
-            "position": 2504
+            "position": 2503
           }
         ],
-        "entry_trigger": 352.16,
+        "entry_trigger": 354.70001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",

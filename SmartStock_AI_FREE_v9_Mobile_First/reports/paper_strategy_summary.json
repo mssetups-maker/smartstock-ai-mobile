@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T13:37:43.921383+00:00",
+  "generated_utc": "2026-12-10T15:59:28.472707+00:00",
   "engine": "10.8-strategy-rules-v1",
   "paper_only": true,
   "total_logged": 16,
@@ -62,5 +62,5 @@
   "new_candidates": 0,
   "tracked_symbols": 6,
   "errors": [],
-  "last_checked_day_utc": "2026-12-09"
+  "last_checked_day_utc": "2026-12-10"
 }
