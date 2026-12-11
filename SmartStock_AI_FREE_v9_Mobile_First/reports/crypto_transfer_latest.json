@@ -1,59 +1,59 @@
 {
-  "timestamp_utc": "2026-12-10T15:59:28.472707+00:00",
+  "timestamp_utc": "2026-12-11T17:08:33.497489+00:00",
   "mode": "일일 주식·코인 전이학습: 5/21/63거래일, 독립 검증",
   "status": "ok",
   "integrated_into_live_stock_predictions": false,
   "why": "연구 결과만 저장하며, 독립 검증과 실제 미래 성과가 확인되기 전에는 실거래 모델을 교체하지 않습니다.",
   "crypto_coverage": {
     "KRW-BTC": {
-      "rows": 3363,
+      "rows": 3364,
       "first": "2017-09-25T00:00:00",
-      "last": "2026-12-09T00:00:00",
+      "last": "2026-12-10T00:00:00",
       "deep_backfill": false
     },
     "KRW-ETH": {
-      "rows": 3360,
+      "rows": 3361,
       "first": "2017-09-25T00:00:00",
-      "last": "2026-12-09T00:00:00",
+      "last": "2026-12-10T00:00:00",
       "deep_backfill": false
     },
     "KRW-SOL": {
-      "rows": 1882,
+      "rows": 1883,
       "first": "2021-10-15T00:00:00",
-      "last": "2026-12-09T00:00:00",
+      "last": "2026-12-10T00:00:00",
       "deep_backfill": false
     }
   },
   "stock_sources": {
     "TSLA": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     },
     "NVDA": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     },
     "CRWV": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 428
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 429
     },
     "AAPL": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     },
     "MSFT": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     },
     "QQQ": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     }
   },
   "novel_pattern_research": {
@@ -62,42 +62,42 @@
       "stocks": {
         "clusters": 32,
         "validated_candidates": 0,
-        "holdout_cases": 3199
+        "holdout_cases": 3135
       },
       "crypto_daily": {
-        "clusters": 30,
-        "validated_candidates": 2,
-        "holdout_cases": 1536
+        "clusters": 29,
+        "validated_candidates": 1,
+        "holdout_cases": 1516
       },
       "crypto_5min": {
         "clusters": 15,
         "validated_candidates": 0,
-        "holdout_cases": 690
+        "holdout_cases": 667
       }
     },
     "errors": [],
     "forward_outcomes": {
-      "pending": 190,
-      "resolved": 288,
-      "evaluated_correct": 111,
+      "pending": 197,
+      "resolved": 299,
+      "evaluated_correct": 112,
       "note": "예측 당시 관측 기록만 이후 가격이 확정되면 채점; 검증되지 않은 연구 후보"
     }
   },
   "paper_strategy_audit": {
-    "generated_utc": "2026-12-10T15:59:28.472707+00:00",
+    "generated_utc": "2026-12-11T17:08:33.497489+00:00",
     "engine": "10.8-strategy-rules-v1",
     "paper_only": true,
     "total_logged": 16,
-    "pending": 4,
-    "settled": 12,
+    "pending": 3,
+    "settled": 13,
     "invalidated": 0,
-    "win_rate_pct": 33.33,
+    "win_rate_pct": 30.77,
     "win_rate_wilson95_pct": [
-      13.8,
-      60.9
+      12.7,
+      57.6
     ],
-    "average_net_return_pct": -0.852,
-    "average_net_after_0_6pct_cost": -1.152,
+    "average_net_return_pct": -1.58,
+    "average_net_after_0_6pct_cost": -1.88,
     "by_strategy": {
       "breakout": {
         "settled": 2,
@@ -105,9 +105,9 @@
         "average_net_pct": -5.571
       },
       "pullback": {
-        "settled": 7,
+        "settled": 8,
         "positive": 3,
-        "average_net_pct": -0.489
+        "average_net_pct": -1.717
       },
       "rebound": {
         "settled": 3,
@@ -135,10 +135,10 @@
         "positive_rate_pct": 0.0
       },
       "TSLA": {
-        "settled": 2,
-        "pending": 1,
-        "average_net_pct": 4.165,
-        "positive_rate_pct": 50.0
+        "settled": 3,
+        "pending": 0,
+        "average_net_pct": -0.661,
+        "positive_rate_pct": 33.3
       }
     },
     "drift_warning": null,
@@ -147,16 +147,16 @@
     "new_candidates": 0,
     "tracked_symbols": 6,
     "errors": [],
-    "last_checked_day_utc": "2026-12-10",
+    "last_checked_day_utc": "2026-12-11",
     "status": "ok"
   },
   "opportunity_funnel": {
     "version": "10.10-opportunity-funnel-1",
-    "timestamp_utc": "2026-12-10T15:59:28.472707+00:00",
+    "timestamp_utc": "2026-12-11T17:08:33.497489+00:00",
     "status": "ok",
     "covered_symbols": 6,
     "signal_symbols": 0,
-    "near_miss_symbols": 3,
+    "near_miss_symbols": 0,
     "inactive_symbols": 6,
     "errors": [],
     "paper_only": true,
@@ -164,12 +164,12 @@
   },
   "forward_ml_audit": {
     "engine": "10.8-RF-prospective-v1",
-    "last_checked_day_utc": "2026-12-10",
+    "last_checked_day_utc": "2026-12-11",
     "paper_only": true,
     "total_logged": 246,
-    "pending": 106,
+    "pending": 101,
     "invalidated": 0,
-    "settled": 140,
+    "settled": 145,
     "by_horizon": {
       "5": {
         "n": 105,
@@ -185,32 +185,32 @@
         "avg_predicted_score": 0.5096
       },
       "21": {
-        "n": 35,
-        "distinct_signal_dates": 6,
+        "n": 40,
+        "distinct_signal_dates": 7,
         "nonoverlap_proxy": 1,
-        "observed_up_rate_pct": 40.0,
-        "always_up_accuracy_pct": 40.0,
-        "average_score_minus_observed_up_pct": 18.98,
-        "brier_improvement_over_fixed_half": -0.07728,
-        "accuracy_pct": 34.29,
-        "brier": 0.3273,
+        "observed_up_rate_pct": 35.0,
+        "always_up_accuracy_pct": 35.0,
+        "average_score_minus_observed_up_pct": 21.02,
+        "brier_improvement_over_fixed_half": -0.05326,
+        "accuracy_pct": 42.5,
+        "brier": 0.3033,
         "baseline_0_5_brier": 0.25,
-        "avg_predicted_score": 0.5898
+        "avg_predicted_score": 0.5602
       }
     },
     "by_symbol": {
       "AAPL": {
-        "n": 24,
+        "n": 25,
         "distinct_signal_dates": 18,
         "nonoverlap_proxy": 5,
-        "observed_up_rate_pct": 70.83,
-        "always_up_accuracy_pct": 70.83,
-        "average_score_minus_observed_up_pct": -21.96,
-        "brier_improvement_over_fixed_half": -0.01963,
-        "accuracy_pct": 37.5,
-        "brier": 0.2696,
+        "observed_up_rate_pct": 68.0,
+        "always_up_accuracy_pct": 68.0,
+        "average_score_minus_observed_up_pct": -19.51,
+        "brier_improvement_over_fixed_half": -0.01507,
+        "accuracy_pct": 40.0,
+        "brier": 0.2651,
         "baseline_0_5_brier": 0.25,
-        "avg_predicted_score": 0.4887
+        "avg_predicted_score": 0.4849
       },
       "CRWV": {
         "n": 22,
@@ -226,43 +226,43 @@
         "avg_predicted_score": 0.6812
       },
       "MSFT": {
-        "n": 24,
+        "n": 25,
         "distinct_signal_dates": 18,
         "nonoverlap_proxy": 5,
-        "observed_up_rate_pct": 16.67,
-        "always_up_accuracy_pct": 16.67,
-        "average_score_minus_observed_up_pct": 33.35,
-        "brier_improvement_over_fixed_half": -0.01504,
-        "accuracy_pct": 54.17,
-        "brier": 0.265,
+        "observed_up_rate_pct": 16.0,
+        "always_up_accuracy_pct": 16.0,
+        "average_score_minus_observed_up_pct": 33.93,
+        "brier_improvement_over_fixed_half": -0.01355,
+        "accuracy_pct": 56.0,
+        "brier": 0.2636,
         "baseline_0_5_brier": 0.25,
-        "avg_predicted_score": 0.5002
+        "avg_predicted_score": 0.4993
       },
       "NVDA": {
-        "n": 24,
+        "n": 25,
         "distinct_signal_dates": 18,
         "nonoverlap_proxy": 5,
-        "observed_up_rate_pct": 16.67,
-        "always_up_accuracy_pct": 16.67,
-        "average_score_minus_observed_up_pct": 42.94,
-        "brier_improvement_over_fixed_half": -0.09455,
-        "accuracy_pct": 41.67,
-        "brier": 0.3445,
+        "observed_up_rate_pct": 16.0,
+        "always_up_accuracy_pct": 16.0,
+        "average_score_minus_observed_up_pct": 42.89,
+        "brier_improvement_over_fixed_half": -0.08767,
+        "accuracy_pct": 44.0,
+        "brier": 0.3377,
         "baseline_0_5_brier": 0.25,
-        "avg_predicted_score": 0.5961
+        "avg_predicted_score": 0.5889
       },
       "QQQ": {
-        "n": 22,
+        "n": 23,
         "distinct_signal_dates": 17,
         "nonoverlap_proxy": 5,
-        "observed_up_rate_pct": 36.36,
-        "always_up_accuracy_pct": 36.36,
-        "average_score_minus_observed_up_pct": 9.99,
-        "brier_improvement_over_fixed_half": 0.03265,
-        "accuracy_pct": 63.64,
-        "brier": 0.2173,
+        "observed_up_rate_pct": 34.78,
+        "always_up_accuracy_pct": 34.78,
+        "average_score_minus_observed_up_pct": 10.39,
+        "brier_improvement_over_fixed_half": 0.04052,
+        "accuracy_pct": 65.22,
+        "brier": 0.2095,
         "baseline_0_5_brier": 0.25,
-        "avg_predicted_score": 0.4636
+        "avg_predicted_score": 0.4517
       },
       "SPY": {
         "n": 0,
@@ -278,17 +278,17 @@
         "avg_predicted_score": null
       },
       "TSLA": {
-        "n": 24,
+        "n": 25,
         "distinct_signal_dates": 18,
         "nonoverlap_proxy": 5,
-        "observed_up_rate_pct": 75.0,
-        "always_up_accuracy_pct": 75.0,
-        "average_score_minus_observed_up_pct": -29.46,
-        "brier_improvement_over_fixed_half": -0.01382,
-        "accuracy_pct": 41.67,
-        "brier": 0.2638,
+        "observed_up_rate_pct": 72.0,
+        "always_up_accuracy_pct": 72.0,
+        "average_score_minus_observed_up_pct": -27.13,
+        "brier_improvement_over_fixed_half": -0.00659,
+        "accuracy_pct": 44.0,
+        "brier": 0.2566,
         "baseline_0_5_brier": 0.25,
-        "avg_predicted_score": 0.4554
+        "avg_predicted_score": 0.4487
       }
     },
     "reliability": "20건 이상 완료된 동일 기간을 우선 평가. nonoverlap_proxy는 겹침 보정의 참고값일 뿐 종목 간 독립성을 증명하지 않습니다.",
@@ -299,15 +299,15 @@
     "status": "ok"
   },
   "wave_bottom_audit": {
-    "timestamp_utc": "2026-12-10T15:59:28.472707+00:00",
+    "timestamp_utc": "2026-12-11T17:08:33.497489+00:00",
     "status": "ok",
-    "new_candidates": 4,
-    "current_candidates": 4,
+    "new_candidates": 7,
+    "current_candidates": 7,
     "tracked_symbols": 6,
-    "total_logged": 67,
-    "newly_evaluated_horizons": 3,
+    "total_logged": 74,
+    "newly_evaluated_horizons": 2,
     "evaluated_5": 51,
-    "evaluated_21": 23,
+    "evaluated_21": 25,
     "errors": [],
     "note": "기간 종료 전 성적을 미리 계산하지 않습니다. 매수 주문 또는 체결 결과가 아닌 종가 대비 참고 수익률입니다."
   },
@@ -319,59 +319,59 @@
   "results": [
     {
       "horizon_days": 21,
-      "status": "검증 부족 — 기존 주식 모델 유지",
+      "status": "연구상 성능 개선 후보 — 실거래 모델 미교체",
       "adopted": false,
-      "reason": "코인을 합친 모델이 두 시계열 평가 구간에서 일관된 개선을 입증하지 못했습니다.",
-      "stock_training_cases": 1478,
-      "development_cases": 426,
-      "holdout_cases": 426,
+      "reason": "두 시간순 평가 구간에서 Brier가 개선됐습니다. 다른 종목·시장 국면의 반복 검증이 더 필요합니다.",
+      "stock_training_cases": 1477,
+      "development_cases": 427,
+      "holdout_cases": 427,
       "effective_dev_cases": 20,
       "effective_holdout_cases": 20,
       "crypto_training_cases": {
-        "KRW-BTC": 1478,
-        "KRW-ETH": 1478,
-        "KRW-SOL": 373
+        "KRW-BTC": 1477,
+        "KRW-ETH": 1477,
+        "KRW-SOL": 372
       },
-      "stock_training_cutoff": "2023-04-18T00:00:00",
+      "stock_training_cutoff": "2023-04-17T00:00:00",
       "stock_test_start": "2025-03-03T00:00:00",
-      "stock_test_end": "2026-11-09T00:00:00",
+      "stock_test_end": "2026-11-10T00:00:00",
       "crypto_horizon_calendar_days": 29,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1854,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1853,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1851,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1850,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 373,
-          "eligible": 373,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 372,
+          "eligible": 372,
+          "last_eligible": "2023-02-17T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2766,
-      "stock_crypto_dev_brier": 0.2777,
-      "stock_holdout_brier": 0.2453,
-      "stock_crypto_holdout_brier": 0.2392,
-      "stock_holdout_accuracy": 0.561,
-      "stock_crypto_holdout_accuracy": 0.5657,
+      "stock_dev_brier": 0.2771,
+      "stock_crypto_dev_brier": 0.2704,
+      "stock_holdout_brier": 0.2458,
+      "stock_crypto_holdout_brier": 0.2391,
+      "stock_holdout_accuracy": 0.548,
+      "stock_crypto_holdout_accuracy": 0.5761,
       "symbol": "AAPL"
     },
     {
       "horizon_days": 21,
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
-      "reason": "주식의 유효 학습 사례 288개: 전이학습 비교에 필요한 시계열이 부족합니다.",
+      "reason": "주식의 유효 학습 사례 289개: 전이학습 비교에 필요한 시계열이 부족합니다.",
       "symbol": "CRWV"
     },
     {
@@ -379,49 +379,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "코인을 합친 모델이 두 시계열 평가 구간에서 일관된 개선을 입증하지 못했습니다.",
-      "stock_training_cases": 1478,
-      "development_cases": 426,
-      "holdout_cases": 426,
+      "stock_training_cases": 1477,
+      "development_cases": 427,
+      "holdout_cases": 427,
       "effective_dev_cases": 20,
       "effective_holdout_cases": 20,
       "crypto_training_cases": {
-        "KRW-BTC": 1478,
-        "KRW-ETH": 1478,
-        "KRW-SOL": 373
+        "KRW-BTC": 1477,
+        "KRW-ETH": 1477,
+        "KRW-SOL": 372
       },
-      "stock_training_cutoff": "2023-04-18T00:00:00",
+      "stock_training_cutoff": "2023-04-17T00:00:00",
       "stock_test_start": "2025-03-03T00:00:00",
-      "stock_test_end": "2026-11-09T00:00:00",
+      "stock_test_end": "2026-11-10T00:00:00",
       "crypto_horizon_calendar_days": 29,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1854,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1853,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1851,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1850,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 373,
-          "eligible": 373,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 372,
+          "eligible": 372,
+          "last_eligible": "2023-02-17T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2649,
+      "stock_dev_brier": 0.2668,
       "stock_crypto_dev_brier": 0.2711,
-      "stock_holdout_brier": 0.285,
-      "stock_crypto_holdout_brier": 0.2694,
-      "stock_holdout_accuracy": 0.4859,
-      "stock_crypto_holdout_accuracy": 0.5516,
+      "stock_holdout_brier": 0.2905,
+      "stock_crypto_holdout_brier": 0.2731,
+      "stock_holdout_accuracy": 0.452,
+      "stock_crypto_holdout_accuracy": 0.5082,
       "symbol": "MSFT"
     },
     {
@@ -429,49 +429,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "코인을 합친 모델이 두 시계열 평가 구간에서 일관된 개선을 입증하지 못했습니다.",
-      "stock_training_cases": 1478,
-      "development_cases": 426,
-      "holdout_cases": 426,
+      "stock_training_cases": 1477,
+      "development_cases": 427,
+      "holdout_cases": 427,
       "effective_dev_cases": 20,
       "effective_holdout_cases": 20,
       "crypto_training_cases": {
-        "KRW-BTC": 1478,
-        "KRW-ETH": 1478,
-        "KRW-SOL": 373
+        "KRW-BTC": 1477,
+        "KRW-ETH": 1477,
+        "KRW-SOL": 372
       },
-      "stock_training_cutoff": "2023-04-18T00:00:00",
+      "stock_training_cutoff": "2023-04-17T00:00:00",
       "stock_test_start": "2025-03-03T00:00:00",
-      "stock_test_end": "2026-11-09T00:00:00",
+      "stock_test_end": "2026-11-10T00:00:00",
       "crypto_horizon_calendar_days": 29,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1854,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1853,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1851,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1850,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 373,
-          "eligible": 373,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 372,
+          "eligible": 372,
+          "last_eligible": "2023-02-17T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2605,
-      "stock_crypto_dev_brier": 0.2552,
-      "stock_holdout_brier": 0.2511,
-      "stock_crypto_holdout_brier": 0.2534,
-      "stock_holdout_accuracy": 0.507,
-      "stock_crypto_holdout_accuracy": 0.5211,
+      "stock_dev_brier": 0.2614,
+      "stock_crypto_dev_brier": 0.2525,
+      "stock_holdout_brier": 0.2507,
+      "stock_crypto_holdout_brier": 0.2545,
+      "stock_holdout_accuracy": 0.5105,
+      "stock_crypto_holdout_accuracy": 0.4965,
       "symbol": "NVDA"
     },
     {
@@ -479,49 +479,49 @@
       "status": "연구상 성능 개선 후보 — 실거래 모델 미교체",
       "adopted": false,
       "reason": "두 시간순 평가 구간에서 Brier가 개선됐습니다. 다른 종목·시장 국면의 반복 검증이 더 필요합니다.",
-      "stock_training_cases": 1478,
-      "development_cases": 426,
-      "holdout_cases": 426,
+      "stock_training_cases": 1477,
+      "development_cases": 427,
+      "holdout_cases": 427,
       "effective_dev_cases": 20,
       "effective_holdout_cases": 20,
       "crypto_training_cases": {
-        "KRW-BTC": 1478,
-        "KRW-ETH": 1478,
-        "KRW-SOL": 373
+        "KRW-BTC": 1477,
+        "KRW-ETH": 1477,
+        "KRW-SOL": 372
       },
-      "stock_training_cutoff": "2023-04-18T00:00:00",
+      "stock_training_cutoff": "2023-04-17T00:00:00",
       "stock_test_start": "2025-03-03T00:00:00",
-      "stock_test_end": "2026-11-09T00:00:00",
+      "stock_test_end": "2026-11-10T00:00:00",
       "crypto_horizon_calendar_days": 29,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1854,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1853,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1851,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1850,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 373,
-          "eligible": 373,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 372,
+          "eligible": 372,
+          "last_eligible": "2023-02-17T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2442,
-      "stock_crypto_dev_brier": 0.2303,
-      "stock_holdout_brier": 0.2706,
-      "stock_crypto_holdout_brier": 0.254,
-      "stock_holdout_accuracy": 0.5704,
-      "stock_crypto_holdout_accuracy": 0.561,
+      "stock_dev_brier": 0.2459,
+      "stock_crypto_dev_brier": 0.2299,
+      "stock_holdout_brier": 0.2726,
+      "stock_crypto_holdout_brier": 0.2534,
+      "stock_holdout_accuracy": 0.5644,
+      "stock_crypto_holdout_accuracy": 0.5644,
       "symbol": "QQQ"
     },
     {
@@ -529,49 +529,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "코인을 합친 모델이 두 시계열 평가 구간에서 일관된 개선을 입증하지 못했습니다.",
-      "stock_training_cases": 1478,
-      "development_cases": 426,
-      "holdout_cases": 426,
+      "stock_training_cases": 1477,
+      "development_cases": 427,
+      "holdout_cases": 427,
       "effective_dev_cases": 20,
       "effective_holdout_cases": 20,
       "crypto_training_cases": {
-        "KRW-BTC": 1478,
-        "KRW-ETH": 1478,
-        "KRW-SOL": 373
+        "KRW-BTC": 1477,
+        "KRW-ETH": 1477,
+        "KRW-SOL": 372
       },
-      "stock_training_cutoff": "2023-04-18T00:00:00",
+      "stock_training_cutoff": "2023-04-17T00:00:00",
       "stock_test_start": "2025-03-03T00:00:00",
-      "stock_test_end": "2026-11-09T00:00:00",
+      "stock_test_end": "2026-11-10T00:00:00",
       "crypto_horizon_calendar_days": 29,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1854,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1853,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1851,
-          "eligible": 1478,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1850,
+          "eligible": 1477,
+          "last_eligible": "2023-02-17T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 373,
-          "eligible": 373,
-          "last_eligible": "2023-02-18T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 372,
+          "eligible": 372,
+          "last_eligible": "2023-02-17T00:00:00"
         }
       },
       "stock_dev_brier": 0.2634,
-      "stock_crypto_dev_brier": 0.2704,
+      "stock_crypto_dev_brier": 0.2699,
       "stock_holdout_brier": 0.2324,
-      "stock_crypto_holdout_brier": 0.2425,
-      "stock_holdout_accuracy": 0.6056,
-      "stock_crypto_holdout_accuracy": 0.5657,
+      "stock_crypto_holdout_brier": 0.243,
+      "stock_holdout_accuracy": 0.6136,
+      "stock_crypto_holdout_accuracy": 0.6159,
       "symbol": "TSLA"
     },
     {
@@ -579,49 +579,49 @@
       "status": "연구상 성능 개선 후보 — 실거래 모델 미교체",
       "adopted": false,
       "reason": "두 시간순 평가 구간에서 Brier가 개선됐습니다. 다른 종목·시장 국면의 반복 검증이 더 필요합니다.",
-      "stock_training_cases": 1520,
-      "development_cases": 429,
-      "holdout_cases": 429,
-      "effective_dev_cases": 85,
-      "effective_holdout_cases": 85,
+      "stock_training_cases": 1519,
+      "development_cases": 430,
+      "holdout_cases": 430,
+      "effective_dev_cases": 86,
+      "effective_holdout_cases": 86,
       "crypto_training_cases": {
-        "KRW-BTC": 1520,
-        "KRW-ETH": 1520,
-        "KRW-SOL": 476
+        "KRW-BTC": 1519,
+        "KRW-ETH": 1519,
+        "KRW-SOL": 475
       },
-      "stock_training_cutoff": "2023-06-16T00:00:00",
+      "stock_training_cutoff": "2023-06-15T00:00:00",
       "stock_test_start": "2025-03-20T00:00:00",
-      "stock_test_end": "2026-12-02T00:00:00",
+      "stock_test_end": "2026-12-03T00:00:00",
       "crypto_horizon_calendar_days": 7,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1957,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1956,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1954,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1953,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 476,
-          "eligible": 476,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 475,
+          "eligible": 475,
+          "last_eligible": "2023-05-31T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2657,
-      "stock_crypto_dev_brier": 0.2604,
-      "stock_holdout_brier": 0.2552,
-      "stock_crypto_holdout_brier": 0.2535,
-      "stock_holdout_accuracy": 0.4872,
-      "stock_crypto_holdout_accuracy": 0.4802,
+      "stock_dev_brier": 0.2673,
+      "stock_crypto_dev_brier": 0.2618,
+      "stock_holdout_brier": 0.2562,
+      "stock_crypto_holdout_brier": 0.2549,
+      "stock_holdout_accuracy": 0.486,
+      "stock_crypto_holdout_accuracy": 0.4744,
       "symbol": "AAPL"
     },
     {
@@ -629,63 +629,63 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "겹치지 않는 2개 독립 평가 구간의 표본이 각각 12건에 미달합니다.",
-      "stock_training_cases": 1366,
+      "stock_training_cases": 1367,
       "development_cases": 419,
       "holdout_cases": 419,
       "effective_dev_cases": 6,
       "effective_holdout_cases": 6,
       "crypto_training_cases": {
-        "KRW-BTC": 1366,
-        "KRW-ETH": 1366,
-        "KRW-SOL": 89
+        "KRW-BTC": 1367,
+        "KRW-ETH": 1367,
+        "KRW-SOL": 90
       },
-      "stock_training_cutoff": "2022-11-03T00:00:00",
-      "stock_test_start": "2025-01-08T00:00:00",
-      "stock_test_end": "2026-09-10T00:00:00",
+      "stock_training_cutoff": "2022-11-04T00:00:00",
+      "stock_test_start": "2025-01-10T00:00:00",
+      "stock_test_end": "2026-09-11T00:00:00",
       "crypto_horizon_calendar_days": 88,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1570,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1571,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1567,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1568,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 89,
-          "eligible": 89,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 90,
+          "eligible": 90,
+          "last_eligible": "2022-05-11T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2452,
-      "stock_crypto_dev_brier": 0.2608,
-      "stock_holdout_brier": 0.2582,
-      "stock_crypto_holdout_brier": 0.2619,
-      "stock_holdout_accuracy": 0.5179,
-      "stock_crypto_holdout_accuracy": 0.4797,
+      "stock_dev_brier": 0.2438,
+      "stock_crypto_dev_brier": 0.2598,
+      "stock_holdout_brier": 0.2581,
+      "stock_crypto_holdout_brier": 0.262,
+      "stock_holdout_accuracy": 0.5107,
+      "stock_crypto_holdout_accuracy": 0.4678,
       "symbol": "AAPL"
     },
     {
       "horizon_days": 5,
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
-      "reason": "주식의 유효 학습 사례 304개: 전이학습 비교에 필요한 시계열이 부족합니다.",
+      "reason": "주식의 유효 학습 사례 305개: 전이학습 비교에 필요한 시계열이 부족합니다.",
       "symbol": "CRWV"
     },
     {
       "horizon_days": 63,
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
-      "reason": "주식의 유효 학습 사례 246개: 전이학습 비교에 필요한 시계열이 부족합니다.",
+      "reason": "주식의 유효 학습 사례 247개: 전이학습 비교에 필요한 시계열이 부족합니다.",
       "symbol": "CRWV"
     },
     {
@@ -693,49 +693,49 @@
       "status": "연구상 성능 개선 후보 — 실거래 모델 미교체",
       "adopted": false,
       "reason": "두 시간순 평가 구간에서 Brier가 개선됐습니다. 다른 종목·시장 국면의 반복 검증이 더 필요합니다.",
-      "stock_training_cases": 1520,
-      "development_cases": 429,
-      "holdout_cases": 429,
-      "effective_dev_cases": 85,
-      "effective_holdout_cases": 85,
+      "stock_training_cases": 1519,
+      "development_cases": 430,
+      "holdout_cases": 430,
+      "effective_dev_cases": 86,
+      "effective_holdout_cases": 86,
       "crypto_training_cases": {
-        "KRW-BTC": 1520,
-        "KRW-ETH": 1520,
-        "KRW-SOL": 476
+        "KRW-BTC": 1519,
+        "KRW-ETH": 1519,
+        "KRW-SOL": 475
       },
-      "stock_training_cutoff": "2023-06-16T00:00:00",
+      "stock_training_cutoff": "2023-06-15T00:00:00",
       "stock_test_start": "2025-03-20T00:00:00",
-      "stock_test_end": "2026-12-02T00:00:00",
+      "stock_test_end": "2026-12-03T00:00:00",
       "crypto_horizon_calendar_days": 7,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1957,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1956,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1954,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1953,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 476,
-          "eligible": 476,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 475,
+          "eligible": 475,
+          "last_eligible": "2023-05-31T00:00:00"
         }
       },
       "stock_dev_brier": 0.2424,
-      "stock_crypto_dev_brier": 0.2397,
-      "stock_holdout_brier": 0.2543,
-      "stock_crypto_holdout_brier": 0.2488,
-      "stock_holdout_accuracy": 0.4988,
-      "stock_crypto_holdout_accuracy": 0.5641,
+      "stock_crypto_dev_brier": 0.2407,
+      "stock_holdout_brier": 0.2541,
+      "stock_crypto_holdout_brier": 0.2526,
+      "stock_holdout_accuracy": 0.5093,
+      "stock_crypto_holdout_accuracy": 0.514,
       "symbol": "MSFT"
     },
     {
@@ -743,49 +743,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "겹치지 않는 2개 독립 평가 구간의 표본이 각각 12건에 미달합니다.",
-      "stock_training_cases": 1366,
+      "stock_training_cases": 1367,
       "development_cases": 419,
       "holdout_cases": 419,
       "effective_dev_cases": 6,
       "effective_holdout_cases": 6,
       "crypto_training_cases": {
-        "KRW-BTC": 1366,
-        "KRW-ETH": 1366,
-        "KRW-SOL": 89
+        "KRW-BTC": 1367,
+        "KRW-ETH": 1367,
+        "KRW-SOL": 90
       },
-      "stock_training_cutoff": "2022-11-03T00:00:00",
-      "stock_test_start": "2025-01-08T00:00:00",
-      "stock_test_end": "2026-09-10T00:00:00",
+      "stock_training_cutoff": "2022-11-04T00:00:00",
+      "stock_test_start": "2025-01-10T00:00:00",
+      "stock_test_end": "2026-09-11T00:00:00",
       "crypto_horizon_calendar_days": 88,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1570,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1571,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1567,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1568,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 89,
-          "eligible": 89,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 90,
+          "eligible": 90,
+          "last_eligible": "2022-05-11T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2722,
-      "stock_crypto_dev_brier": 0.2701,
-      "stock_holdout_brier": 0.3311,
-      "stock_crypto_holdout_brier": 0.3638,
-      "stock_holdout_accuracy": 0.4344,
-      "stock_crypto_holdout_accuracy": 0.3508,
+      "stock_dev_brier": 0.2726,
+      "stock_crypto_dev_brier": 0.2645,
+      "stock_holdout_brier": 0.3267,
+      "stock_crypto_holdout_brier": 0.3614,
+      "stock_holdout_accuracy": 0.4511,
+      "stock_crypto_holdout_accuracy": 0.3747,
       "symbol": "MSFT"
     },
     {
@@ -793,49 +793,49 @@
       "status": "연구상 성능 개선 후보 — 실거래 모델 미교체",
       "adopted": false,
       "reason": "두 시간순 평가 구간에서 Brier가 개선됐습니다. 다른 종목·시장 국면의 반복 검증이 더 필요합니다.",
-      "stock_training_cases": 1520,
-      "development_cases": 429,
-      "holdout_cases": 429,
-      "effective_dev_cases": 85,
-      "effective_holdout_cases": 85,
+      "stock_training_cases": 1519,
+      "development_cases": 430,
+      "holdout_cases": 430,
+      "effective_dev_cases": 86,
+      "effective_holdout_cases": 86,
       "crypto_training_cases": {
-        "KRW-BTC": 1520,
-        "KRW-ETH": 1520,
-        "KRW-SOL": 476
+        "KRW-BTC": 1519,
+        "KRW-ETH": 1519,
+        "KRW-SOL": 475
       },
-      "stock_training_cutoff": "2023-06-16T00:00:00",
+      "stock_training_cutoff": "2023-06-15T00:00:00",
       "stock_test_start": "2025-03-20T00:00:00",
-      "stock_test_end": "2026-12-02T00:00:00",
+      "stock_test_end": "2026-12-03T00:00:00",
       "crypto_horizon_calendar_days": 7,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1957,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1956,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1954,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1953,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 476,
-          "eligible": 476,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 475,
+          "eligible": 475,
+          "last_eligible": "2023-05-31T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2573,
-      "stock_crypto_dev_brier": 0.2529,
-      "stock_holdout_brier": 0.2585,
-      "stock_crypto_holdout_brier": 0.2507,
-      "stock_holdout_accuracy": 0.4988,
-      "stock_crypto_holdout_accuracy": 0.5221,
+      "stock_dev_brier": 0.2568,
+      "stock_crypto_dev_brier": 0.2523,
+      "stock_holdout_brier": 0.2581,
+      "stock_crypto_holdout_brier": 0.2519,
+      "stock_holdout_accuracy": 0.4977,
+      "stock_crypto_holdout_accuracy": 0.5233,
       "symbol": "NVDA"
     },
     {
@@ -843,49 +843,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "겹치지 않는 2개 독립 평가 구간의 표본이 각각 12건에 미달합니다.",
-      "stock_training_cases": 1366,
+      "stock_training_cases": 1367,
       "development_cases": 419,
       "holdout_cases": 419,
       "effective_dev_cases": 6,
       "effective_holdout_cases": 6,
       "crypto_training_cases": {
-        "KRW-BTC": 1366,
-        "KRW-ETH": 1366,
-        "KRW-SOL": 89
+        "KRW-BTC": 1367,
+        "KRW-ETH": 1367,
+        "KRW-SOL": 90
       },
-      "stock_training_cutoff": "2022-11-03T00:00:00",
-      "stock_test_start": "2025-01-08T00:00:00",
-      "stock_test_end": "2026-09-10T00:00:00",
+      "stock_training_cutoff": "2022-11-04T00:00:00",
+      "stock_test_start": "2025-01-10T00:00:00",
+      "stock_test_end": "2026-09-11T00:00:00",
       "crypto_horizon_calendar_days": 88,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1570,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1571,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1567,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1568,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 89,
-          "eligible": 89,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 90,
+          "eligible": 90,
+          "last_eligible": "2022-05-11T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2453,
-      "stock_crypto_dev_brier": 0.221,
-      "stock_holdout_brier": 0.2576,
-      "stock_crypto_holdout_brier": 0.283,
-      "stock_holdout_accuracy": 0.58,
-      "stock_crypto_holdout_accuracy": 0.4869,
+      "stock_dev_brier": 0.2462,
+      "stock_crypto_dev_brier": 0.2148,
+      "stock_holdout_brier": 0.2601,
+      "stock_crypto_holdout_brier": 0.2829,
+      "stock_holdout_accuracy": 0.5656,
+      "stock_crypto_holdout_accuracy": 0.494,
       "symbol": "NVDA"
     },
     {
@@ -893,49 +893,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "코인을 합친 모델이 두 시계열 평가 구간에서 일관된 개선을 입증하지 못했습니다.",
-      "stock_training_cases": 1520,
-      "development_cases": 429,
-      "holdout_cases": 429,
-      "effective_dev_cases": 85,
-      "effective_holdout_cases": 85,
+      "stock_training_cases": 1519,
+      "development_cases": 430,
+      "holdout_cases": 430,
+      "effective_dev_cases": 86,
+      "effective_holdout_cases": 86,
       "crypto_training_cases": {
-        "KRW-BTC": 1520,
-        "KRW-ETH": 1520,
-        "KRW-SOL": 476
+        "KRW-BTC": 1519,
+        "KRW-ETH": 1519,
+        "KRW-SOL": 475
       },
-      "stock_training_cutoff": "2023-06-16T00:00:00",
+      "stock_training_cutoff": "2023-06-15T00:00:00",
       "stock_test_start": "2025-03-20T00:00:00",
-      "stock_test_end": "2026-12-02T00:00:00",
+      "stock_test_end": "2026-12-03T00:00:00",
       "crypto_horizon_calendar_days": 7,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1957,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1956,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1954,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1953,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 476,
-          "eligible": 476,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 475,
+          "eligible": 475,
+          "last_eligible": "2023-05-31T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2406,
-      "stock_crypto_dev_brier": 0.2386,
-      "stock_holdout_brier": 0.2448,
-      "stock_crypto_holdout_brier": 0.2452,
-      "stock_holdout_accuracy": 0.5618,
-      "stock_crypto_holdout_accuracy": 0.5548,
+      "stock_dev_brier": 0.2412,
+      "stock_crypto_dev_brier": 0.2399,
+      "stock_holdout_brier": 0.2437,
+      "stock_crypto_holdout_brier": 0.2481,
+      "stock_holdout_accuracy": 0.5674,
+      "stock_crypto_holdout_accuracy": 0.5605,
       "symbol": "QQQ"
     },
     {
@@ -943,49 +943,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "겹치지 않는 2개 독립 평가 구간의 표본이 각각 12건에 미달합니다.",
-      "stock_training_cases": 1366,
+      "stock_training_cases": 1367,
       "development_cases": 419,
       "holdout_cases": 419,
       "effective_dev_cases": 6,
       "effective_holdout_cases": 6,
       "crypto_training_cases": {
-        "KRW-BTC": 1366,
-        "KRW-ETH": 1366,
-        "KRW-SOL": 89
+        "KRW-BTC": 1367,
+        "KRW-ETH": 1367,
+        "KRW-SOL": 90
       },
-      "stock_training_cutoff": "2022-11-03T00:00:00",
-      "stock_test_start": "2025-01-08T00:00:00",
-      "stock_test_end": "2026-09-10T00:00:00",
+      "stock_training_cutoff": "2022-11-04T00:00:00",
+      "stock_test_start": "2025-01-10T00:00:00",
+      "stock_test_end": "2026-09-11T00:00:00",
       "crypto_horizon_calendar_days": 88,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1570,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1571,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1567,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1568,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 89,
-          "eligible": 89,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 90,
+          "eligible": 90,
+          "last_eligible": "2022-05-11T00:00:00"
         }
       },
-      "stock_dev_brier": 0.203,
-      "stock_crypto_dev_brier": 0.1716,
-      "stock_holdout_brier": 0.2709,
-      "stock_crypto_holdout_brier": 0.2884,
-      "stock_holdout_accuracy": 0.5513,
-      "stock_crypto_holdout_accuracy": 0.5442,
+      "stock_dev_brier": 0.2006,
+      "stock_crypto_dev_brier": 0.1702,
+      "stock_holdout_brier": 0.2713,
+      "stock_crypto_holdout_brier": 0.2795,
+      "stock_holdout_accuracy": 0.5585,
+      "stock_crypto_holdout_accuracy": 0.5537,
       "symbol": "QQQ"
     },
     {
@@ -993,49 +993,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "코인을 합친 모델이 두 시계열 평가 구간에서 일관된 개선을 입증하지 못했습니다.",
-      "stock_training_cases": 1520,
-      "development_cases": 429,
-      "holdout_cases": 429,
-      "effective_dev_cases": 85,
-      "effective_holdout_cases": 85,
+      "stock_training_cases": 1519,
+      "development_cases": 430,
+      "holdout_cases": 430,
+      "effective_dev_cases": 86,
+      "effective_holdout_cases": 86,
       "crypto_training_cases": {
-        "KRW-BTC": 1520,
-        "KRW-ETH": 1520,
-        "KRW-SOL": 476
+        "KRW-BTC": 1519,
+        "KRW-ETH": 1519,
+        "KRW-SOL": 475
       },
-      "stock_training_cutoff": "2023-06-16T00:00:00",
+      "stock_training_cutoff": "2023-06-15T00:00:00",
       "stock_test_start": "2025-03-20T00:00:00",
-      "stock_test_end": "2026-12-02T00:00:00",
+      "stock_test_end": "2026-12-03T00:00:00",
       "crypto_horizon_calendar_days": 7,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1957,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1956,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1954,
-          "eligible": 1520,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1953,
+          "eligible": 1519,
+          "last_eligible": "2023-05-31T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 476,
-          "eligible": 476,
-          "last_eligible": "2023-06-01T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 475,
+          "eligible": 475,
+          "last_eligible": "2023-05-31T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2533,
-      "stock_crypto_dev_brier": 0.2554,
+      "stock_dev_brier": 0.2548,
+      "stock_crypto_dev_brier": 0.2562,
       "stock_holdout_brier": 0.2571,
-      "stock_crypto_holdout_brier": 0.2544,
-      "stock_holdout_accuracy": 0.5012,
-      "stock_crypto_holdout_accuracy": 0.4569,
+      "stock_crypto_holdout_brier": 0.2542,
+      "stock_holdout_accuracy": 0.5023,
+      "stock_crypto_holdout_accuracy": 0.4349,
       "symbol": "TSLA"
     },
     {
@@ -1043,49 +1043,49 @@
       "status": "검증 부족 — 기존 주식 모델 유지",
       "adopted": false,
       "reason": "겹치지 않는 2개 독립 평가 구간의 표본이 각각 12건에 미달합니다.",
-      "stock_training_cases": 1366,
+      "stock_training_cases": 1367,
       "development_cases": 419,
       "holdout_cases": 419,
       "effective_dev_cases": 6,
       "effective_holdout_cases": 6,
       "crypto_training_cases": {
-        "KRW-BTC": 1366,
-        "KRW-ETH": 1366,
-        "KRW-SOL": 89
+        "KRW-BTC": 1367,
+        "KRW-ETH": 1367,
+        "KRW-SOL": 90
       },
-      "stock_training_cutoff": "2022-11-03T00:00:00",
-      "stock_test_start": "2025-01-08T00:00:00",
-      "stock_test_end": "2026-09-10T00:00:00",
+      "stock_training_cutoff": "2022-11-04T00:00:00",
+      "stock_test_start": "2025-01-10T00:00:00",
+      "stock_test_end": "2026-09-11T00:00:00",
       "crypto_horizon_calendar_days": 88,
       "crypto_diagnostics": {
         "KRW-BTC": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1570,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1571,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-ETH": {
           "observed_start": "2017-09-25T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 1567,
-          "eligible": 1366,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 1568,
+          "eligible": 1367,
+          "last_eligible": "2022-05-11T00:00:00"
         },
         "KRW-SOL": {
           "observed_start": "2021-10-15T00:00:00",
-          "observed_end": "2026-12-09T00:00:00",
-          "eligible_before_downsample": 89,
-          "eligible": 89,
-          "last_eligible": "2022-05-10T00:00:00"
+          "observed_end": "2026-12-10T00:00:00",
+          "eligible_before_downsample": 90,
+          "eligible": 90,
+          "last_eligible": "2022-05-11T00:00:00"
         }
       },
-      "stock_dev_brier": 0.2986,
-      "stock_crypto_dev_brier": 0.2763,
-      "stock_holdout_brier": 0.2265,
-      "stock_crypto_holdout_brier": 0.2572,
-      "stock_holdout_accuracy": 0.6468,
-      "stock_crypto_holdout_accuracy": 0.4964,
+      "stock_dev_brier": 0.2992,
+      "stock_crypto_dev_brier": 0.2771,
+      "stock_holdout_brier": 0.2297,
+      "stock_crypto_holdout_brier": 0.2551,
+      "stock_holdout_accuracy": 0.6348,
+      "stock_crypto_holdout_accuracy": 0.5131,
       "symbol": "TSLA"
     }
   ],

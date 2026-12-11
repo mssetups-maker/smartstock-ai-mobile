@@ -1,38 +1,38 @@
 {
   "version": "11.2.0",
-  "timestamp_utc": "2026-12-10T15:59:28.472707+00:00",
+  "timestamp_utc": "2026-12-11T17:08:33.497489+00:00",
   "status": "ok",
   "stock_crypto_experiments": 18,
   "stock_sources": {
     "TSLA": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     },
     "NVDA": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     },
     "CRWV": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 428
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 429
     },
     "AAPL": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     },
     "MSFT": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     },
     "QQQ": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-09 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-10 00:00:00",
+      "rows": 2513
     }
   },
   "stock_symbols_analyzed": 6,
@@ -41,7 +41,7 @@
   "opportunity_diagnostic_status": "ok",
   "wave_bottom_audit_status": "ok",
   "opportunity_signal_symbols": 0,
-  "opportunity_near_miss_symbols": 3,
+  "opportunity_near_miss_symbols": 0,
   "ml_forward_status": "ok",
   "pattern_research_status": "ok",
   "failed_subsystems": [],

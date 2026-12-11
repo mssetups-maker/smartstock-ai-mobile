@@ -1,13 +1,13 @@
 {
-  "timestamp_utc": "2026-12-10T15:59:28.472707+00:00",
+  "timestamp_utc": "2026-12-11T17:08:33.497489+00:00",
   "status": "ok",
-  "new_candidates": 4,
-  "current_candidates": 4,
+  "new_candidates": 7,
+  "current_candidates": 7,
   "tracked_symbols": 6,
-  "total_logged": 67,
-  "newly_evaluated_horizons": 3,
+  "total_logged": 74,
+  "newly_evaluated_horizons": 2,
   "evaluated_5": 51,
-  "evaluated_21": 23,
+  "evaluated_21": 25,
   "errors": [],
   "by_symbol": {
     "TSLA": [
@@ -21,7 +21,7 @@
         "observed_low": 344.32999,
         "observed_low_date": "2026-11-20",
         "confirmed_asof": null,
-        "latest_price": 349.01999,
+        "latest_price": 347.87,
         "invalidation": null,
         "reevaluate": 252.23996,
         "anchors": [
@@ -44,7 +44,7 @@
             "position": 2494
           }
         ],
-        "entry_trigger": 366.54001,
+        "entry_trigger": 361.20001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",
@@ -57,8 +57,86 @@
     "NVDA": [],
     "CRWV": [
       {
+        "kind": "2파 저점",
+        "status": "관찰 구간",
+        "invalidated": false,
+        "confirmed": false,
+        "zone_low": 41.57942,
+        "zone_high": 47.165,
+        "observed_low": 43.78,
+        "observed_low_date": "2026-12-10",
+        "confirmed_asof": null,
+        "latest_price": 43.93,
+        "invalidation": 37.4,
+        "reevaluate": null,
+        "anchors": [
+          {
+            "label": "0 (시작)",
+            "date": "2026-11-25",
+            "price": 37.4,
+            "position": 418
+          },
+          {
+            "label": "1 (상승 고점)",
+            "date": "2026-12-03",
+            "price": 56.93,
+            "position": 423
+          }
+        ],
+        "entry_trigger": 47.8,
+        "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
+        "reasons": [
+          "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",
+          "기준 저점 관측 43.78 (2026-12-10), 예상 구간 41.58~47.17",
+          "후행 확정 지점은 좌우 스윙 민감도만큼의 캔들이 지난 후 확인하므로 저점 당일 확정할 수 없습니다."
+        ],
+        "research_only": true
+      },
+      {
+        "kind": "C파 저점",
+        "status": "관찰 구간",
+        "invalidated": false,
+        "confirmed": false,
+        "zone_low": 17.08675,
+        "zone_high": 41.71175,
+        "observed_low": 43.78,
+        "observed_low_date": "2026-12-10",
+        "confirmed_asof": null,
+        "latest_price": 43.93,
+        "invalidation": null,
+        "reevaluate": 7.68,
+        "anchors": [
+          {
+            "label": "A 시작",
+            "date": "2026-11-11",
+            "price": 62.025,
+            "position": 408
+          },
+          {
+            "label": "A 저점",
+            "date": "2026-11-25",
+            "price": 37.4,
+            "position": 418
+          },
+          {
+            "label": "B 고점",
+            "date": "2026-12-03",
+            "price": 56.93,
+            "position": 423
+          }
+        ],
+        "entry_trigger": 47.8,
+        "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
+        "reasons": [
+          "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",
+          "기준 저점 관측 43.78 (2026-12-10), 예상 구간 17.09~41.71",
+          "후행 확정 지점은 좌우 스윙 민감도만큼의 캔들이 지난 후 확인하므로 저점 당일 확정할 수 없습니다."
+        ],
+        "research_only": true
+      },
+      {
         "kind": "Z파 저점",
-        "status": "초기 반등 관찰",
+        "status": "관찰 구간",
         "invalidated": false,
         "confirmed": false,
         "zone_low": 1e-05,
@@ -66,7 +144,7 @@
         "observed_low": 37.4,
         "observed_low_date": "2026-11-25",
         "confirmed_asof": null,
-        "latest_price": 46.94,
+        "latest_price": 43.93,
         "invalidation": null,
         "reevaluate": -16.925,
         "anchors": [
@@ -101,7 +179,7 @@
             "position": 408
           }
         ],
-        "entry_trigger": 46.41,
+        "entry_trigger": 47.8,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "W-X-Y-X-Z 형태와 유사한 주요 스윙 골격. W/Y/Z 내부 ABC 확인 없이 진짜 삼중 지그재그로 확정 불가.",
@@ -122,7 +200,7 @@
         "observed_low": 340.56,
         "observed_low_date": "2026-11-20",
         "confirmed_asof": null,
-        "latest_price": 352.26999,
+        "latest_price": 341.42999,
         "invalidation": 325.08299,
         "reevaluate": null,
         "anchors": [
@@ -139,7 +217,7 @@
             "position": 2494
           }
         ],
-        "entry_trigger": 354.70001,
+        "entry_trigger": 353.85001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",
@@ -155,10 +233,10 @@
         "confirmed": false,
         "zone_low": 326.70316,
         "zone_high": 346.97315,
-        "observed_low": 343.72,
-        "observed_low_date": "2026-12-03",
+        "observed_low": 340.87,
+        "observed_low_date": "2026-12-10",
         "confirmed_asof": null,
-        "latest_price": 352.26999,
+        "latest_price": 341.42999,
         "invalidation": null,
         "reevaluate": 318.96002,
         "anchors": [
@@ -181,18 +259,55 @@
             "position": 2503
           }
         ],
-        "entry_trigger": 354.70001,
+        "entry_trigger": 353.85001,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",
-          "기준 저점 관측 343.72 (2026-12-03), 예상 구간 326.70~346.97",
+          "기준 저점 관측 340.87 (2026-12-10), 예상 구간 326.70~346.97",
           "후행 확정 지점은 좌우 스윙 민감도만큼의 캔들이 지난 후 확인하므로 저점 당일 확정할 수 없습니다."
         ],
         "research_only": true
       }
     ],
     "MSFT": [],
-    "QQQ": []
+    "QQQ": [
+      {
+        "kind": "2파 저점",
+        "status": "관찰 구간",
+        "invalidated": false,
+        "confirmed": false,
+        "zone_low": 621.04734,
+        "zone_high": 640.84998,
+        "observed_low": 631.65997,
+        "observed_low_date": "2026-12-10",
+        "confirmed_asof": null,
+        "latest_price": 632.59998,
+        "invalidation": 606.22998,
+        "reevaluate": null,
+        "anchors": [
+          {
+            "label": "0 (시작)",
+            "date": "2026-11-20",
+            "price": 606.22998,
+            "position": 2499
+          },
+          {
+            "label": "1 (상승 고점)",
+            "date": "2026-12-03",
+            "price": 675.46997,
+            "position": 2507
+          }
+        ],
+        "entry_trigger": 655.39001,
+        "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
+        "reasons": [
+          "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",
+          "기준 저점 관측 631.66 (2026-12-10), 예상 구간 621.05~640.85",
+          "후행 확정 지점은 좌우 스윙 민감도만큼의 캔들이 지난 후 확인하므로 저점 당일 확정할 수 없습니다."
+        ],
+        "research_only": true
+      }
+    ]
   },
   "note": "기간 종료 전 성적을 미리 계산하지 않습니다. 매수 주문 또는 체결 결과가 아닌 종가 대비 참고 수익률입니다."
 }
