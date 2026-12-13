@@ -1,19 +1,14 @@
 {
-  "timestamp_utc": "2026-12-12T16:04:58.841196+00:00",
-  "status": "partial",
-  "new_candidates": 6,
+  "timestamp_utc": "2026-12-13T15:01:33.208132+00:00",
+  "status": "ok",
+  "new_candidates": 0,
   "current_candidates": 6,
-  "tracked_symbols": 5,
+  "tracked_symbols": 6,
   "total_logged": 80,
-  "newly_evaluated_horizons": 4,
+  "newly_evaluated_horizons": 0,
   "evaluated_5": 55,
   "evaluated_21": 25,
-  "errors": [
-    {
-      "symbol": "MSFT",
-      "error": "고가/저가가 잘못된 캔들이 있습니다."
-    }
-  ],
+  "errors": [],
   "by_symbol": {
     "TSLA": [
       {
@@ -238,6 +233,7 @@
         "research_only": true
       }
     ],
+    "MSFT": [],
     "QQQ": [
       {
         "kind": "2파 저점",
