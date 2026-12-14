@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-13T15:01:33.208132+00:00",
+  "timestamp_utc": "2026-12-14T16:21:55.415120+00:00",
   "status": "ok",
   "new_candidates": 0,
   "current_candidates": 6,
@@ -29,19 +29,19 @@
             "label": "A 시작",
             "date": "2026-11-02",
             "price": 414.23001,
-            "position": 2485
+            "position": 2483
           },
           {
             "label": "A 저점",
             "date": "2026-11-05",
             "price": 338.14999,
-            "position": 2488
+            "position": 2486
           },
           {
             "label": "B 고점",
             "date": "2026-11-13",
             "price": 404.39999,
-            "position": 2494
+            "position": 2492
           }
         ],
         "entry_trigger": 362.45001,
@@ -172,13 +172,13 @@
             "label": "0 (시작)",
             "date": "2026-11-03",
             "price": 325.08299,
-            "position": 2486
+            "position": 2484
           },
           {
             "label": "1 (상승 고점)",
             "date": "2026-11-13",
             "price": 360.82999,
-            "position": 2494
+            "position": 2492
           }
         ],
         "entry_trigger": 351.78,
@@ -208,19 +208,19 @@
             "label": "A 시작",
             "date": "2026-11-13",
             "price": 360.82999,
-            "position": 2494
+            "position": 2492
           },
           {
             "label": "A 저점",
             "date": "2026-11-20",
             "price": 340.56,
-            "position": 2499
+            "position": 2497
           },
           {
             "label": "B 고점",
             "date": "2026-11-27",
             "price": 359.5,
-            "position": 2503
+            "position": 2501
           }
         ],
         "entry_trigger": 351.78,
@@ -253,13 +253,13 @@
             "label": "0 (시작)",
             "date": "2026-11-20",
             "price": 606.22998,
-            "position": 2499
+            "position": 2497
           },
           {
             "label": "1 (상승 고점)",
             "date": "2026-12-03",
             "price": 675.46997,
-            "position": 2507
+            "position": 2505
           }
         ],
         "entry_trigger": 657.42999,

@@ -1,18 +1,18 @@
 {
   "version": "11.2.0",
-  "timestamp_utc": "2026-12-13T15:01:33.208132+00:00",
+  "timestamp_utc": "2026-12-14T16:21:55.415120+00:00",
   "status": "ok",
   "stock_crypto_experiments": 18,
   "stock_sources": {
     "TSLA": {
       "provider": "Yahoo adjusted daily",
       "last_completed_bar": "2026-12-11 00:00:00",
-      "rows": 2514
+      "rows": 2512
     },
     "NVDA": {
       "provider": "Yahoo adjusted daily",
       "last_completed_bar": "2026-12-11 00:00:00",
-      "rows": 2514
+      "rows": 2512
     },
     "CRWV": {
       "provider": "Yahoo adjusted daily",
@@ -22,17 +22,17 @@
     "AAPL": {
       "provider": "Yahoo adjusted daily",
       "last_completed_bar": "2026-12-11 00:00:00",
-      "rows": 2514
+      "rows": 2512
     },
     "MSFT": {
       "provider": "Yahoo adjusted daily",
       "last_completed_bar": "2026-12-11 00:00:00",
-      "rows": 2514
+      "rows": 2512
     },
     "QQQ": {
       "provider": "Yahoo adjusted daily",
       "last_completed_bar": "2026-12-11 00:00:00",
-      "rows": 2514
+      "rows": 2512
     }
   },
   "stock_symbols_analyzed": 6,

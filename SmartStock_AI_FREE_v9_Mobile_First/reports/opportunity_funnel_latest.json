@@ -15,7 +15,7 @@
         "pullback_band_high": 356.235895,
         "pullback_band_low": 345.950449
       },
-      "observed_candles": 2514,
+      "observed_candles": 2512,
       "paper_only": true,
       "period_bars": 252,
       "reliability_note": "과거 발생일 수는 독립 체결 거래나 수익률이 아닙니다. 시장 위험, 뉴스/옵션, 실시간 변동은 반영하지 않았습니다.",
@@ -207,7 +207,7 @@
         "pullback_band_high": 494.631423,
         "pullback_band_low": 472.336135
       },
-      "observed_candles": 2514,
+      "observed_candles": 2512,
       "paper_only": true,
       "period_bars": 252,
       "reliability_note": "과거 발생일 수는 독립 체결 거래나 수익률이 아닙니다. 시장 위험, 뉴스/옵션, 실시간 변동은 반영하지 않았습니다.",
@@ -302,7 +302,7 @@
         "pullback_band_high": 153.616816,
         "pullback_band_low": 139.517007
       },
-      "observed_candles": 2514,
+      "observed_candles": 2512,
       "paper_only": true,
       "period_bars": 252,
       "reliability_note": "과거 발생일 수는 독립 체결 거래나 수익률이 아닙니다. 시장 위험, 뉴스/옵션, 실시간 변동은 반영하지 않았습니다.",
@@ -393,7 +393,7 @@
         "pullback_band_high": 665.465317,
         "pullback_band_low": 640.796757
       },
-      "observed_candles": 2514,
+      "observed_candles": 2512,
       "paper_only": true,
       "period_bars": 252,
       "reliability_note": "과거 발생일 수는 독립 체결 거래나 수익률이 아닙니다. 시장 위험, 뉴스/옵션, 실시간 변동은 반영하지 않았습니다.",
@@ -484,7 +484,7 @@
         "pullback_band_high": 399.218156,
         "pullback_band_low": 372.706258
       },
-      "observed_candles": 2514,
+      "observed_candles": 2512,
       "paper_only": true,
       "period_bars": 252,
       "reliability_note": "과거 발생일 수는 독립 체결 거래나 수익률이 아닙니다. 시장 위험, 뉴스/옵션, 실시간 변동은 반영하지 않았습니다.",
@@ -568,7 +568,7 @@
   "paper_only": true,
   "signal_symbols": 0,
   "status": "ok",
-  "timestamp_utc": "2026-12-13T15:01:33.208132+00:00",
+  "timestamp_utc": "2026-12-14T16:21:55.415120+00:00",
   "version": "10.10-opportunity-funnel-1",
   "warning": "후보가 많아지는 것 자체는 정확도 향상이 아닙니다. 규칙 진입 및 보유 기간별 실전 이후 성적을 따로 검증해야 합니다."
 }
