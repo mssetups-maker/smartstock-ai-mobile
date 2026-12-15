@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-14T16:21:55.415120+00:00",
+  "generated_utc": "2026-12-15T20:53:17.120573+00:00",
   "engine": "10.8-strategy-rules-v1",
   "paper_only": true,
   "total_logged": 16,
-  "pending": 3,
-  "settled": 13,
+  "pending": 1,
+  "settled": 15,
   "invalidated": 0,
-  "win_rate_pct": 30.77,
+  "win_rate_pct": 26.67,
   "win_rate_wilson95_pct": [
-    12.7,
-    57.6
+    10.9,
+    52.0
   ],
-  "average_net_return_pct": -1.58,
-  "average_net_after_0_6pct_cost": -1.88,
+  "average_net_return_pct": -1.931,
+  "average_net_after_0_6pct_cost": -2.231,
   "by_strategy": {
     "breakout": {
       "settled": 2,
@@ -20,9 +20,9 @@
       "average_net_pct": -5.571
     },
     "pullback": {
-      "settled": 8,
+      "settled": 10,
       "positive": 3,
-      "average_net_pct": -1.717
+      "average_net_pct": -2.215
     },
     "rebound": {
       "settled": 3,
@@ -32,10 +32,10 @@
   },
   "by_symbol": {
     "AAPL": {
-      "settled": 3,
-      "pending": 2,
-      "average_net_pct": -0.665,
-      "positive_rate_pct": 66.7
+      "settled": 5,
+      "pending": 0,
+      "average_net_pct": -2.083,
+      "positive_rate_pct": 40.0
     },
     "CRWV": {
       "settled": 1,
@@ -62,5 +62,5 @@
   "new_candidates": 0,
   "tracked_symbols": 6,
   "errors": [],
-  "last_checked_day_utc": "2026-12-14"
+  "last_checked_day_utc": "2026-12-15"
 }
