@@ -1,70 +1,70 @@
 {
-  "timestamp_utc": "2026-12-18T18:07:41.652693+00:00",
+  "timestamp_utc": "2026-12-18T21:58:33.366336+00:00",
   "mode": "15분 예약 감시 (실시간 아님)",
   "cryptocurrency": [
     {
       "market": "KRW-BTC",
-      "close": 62096000.0,
-      "last_candle_utc": "2026-12-18T18:00:00",
-      "last_1h_return_pct": 0.481,
+      "close": 62415000.0,
+      "last_candle_utc": "2026-12-18T21:50:00",
+      "last_1h_return_pct": 0.995,
       "sample_count": 28,
-      "saved_5min_rows": 17926,
+      "saved_5min_rows": 17972,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     },
     {
       "market": "KRW-ETH",
-      "close": 2035000.0,
-      "last_candle_utc": "2026-12-18T18:00:00",
-      "last_1h_return_pct": -0.294,
+      "close": 2065000.0,
+      "last_candle_utc": "2026-12-18T21:50:00",
+      "last_1h_return_pct": 1.925,
       "sample_count": 28,
-      "saved_5min_rows": 17927,
+      "saved_5min_rows": 17973,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     },
     {
       "market": "KRW-SOL",
-      "close": 78050.0,
-      "last_candle_utc": "2026-12-18T18:00:00",
-      "last_1h_return_pct": 0.97,
+      "close": 78600.0,
+      "last_candle_utc": "2026-12-18T21:50:00",
+      "last_1h_return_pct": 1.223,
       "sample_count": 28,
-      "saved_5min_rows": 17925,
+      "saved_5min_rows": 17971,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     }
   ],
   "stocks": [
     {
       "symbol": "TSLA",
-      "last_observed_bar": "2026-12-18T12:30:00",
-      "close": 390.41,
+      "last_observed_bar": "2026-12-18T15:30:00",
+      "close": 393.425,
       "source": "무료 Yahoo: 지연 또는 불완전 가능"
     },
     {
       "symbol": "NVDA",
-      "last_observed_bar": "2026-12-18T12:30:00",
-      "close": 138.7901,
+      "last_observed_bar": "2026-12-18T15:30:00",
+      "close": 141.23,
       "source": "무료 Yahoo: 지연 또는 불완전 가능"
     },
     {
       "symbol": "CRWV",
-      "last_observed_bar": "2026-12-18T12:30:00",
-      "close": 54.69,
+      "last_observed_bar": "2026-12-18T15:30:00",
+      "close": 55.51,
       "source": "무료 Yahoo: 지연 또는 불완전 가능"
     },
     {
       "symbol": "AAPL",
-      "last_observed_bar": "2026-12-18T12:30:00",
-      "close": 337.07,
+      "last_observed_bar": "2026-12-18T15:30:00",
+      "close": 338.03,
       "source": "무료 Yahoo: 지연 또는 불완전 가능"
     },
     {
       "symbol": "MSFT",
-      "last_observed_bar": "2026-12-18T12:30:00",
-      "close": 447.955,
+      "last_observed_bar": "2026-12-18T15:30:00",
+      "close": 452.74,
       "source": "무료 Yahoo: 지연 또는 불완전 가능"
     },
     {
       "symbol": "QQQ",
-      "last_observed_bar": "2026-12-18T12:30:00",
-      "close": 674.44,
+      "last_observed_bar": "2026-12-18T15:30:00",
+      "close": 677.8,
       "source": "무료 Yahoo: 지연 또는 불완전 가능"
     }
   ],
