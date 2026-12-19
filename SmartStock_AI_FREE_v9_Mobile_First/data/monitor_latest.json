@@ -1,32 +1,32 @@
 {
-  "timestamp_utc": "2026-12-19T06:24:18.486293+00:00",
+  "timestamp_utc": "2026-12-19T13:14:39.900896+00:00",
   "mode": "15분 예약 감시 (실시간 아님)",
   "cryptocurrency": [
     {
       "market": "KRW-BTC",
-      "close": 63672000.0,
-      "last_candle_utc": "2026-12-19T06:15:00",
-      "last_1h_return_pct": 0.171,
+      "close": 64032000.0,
+      "last_candle_utc": "2026-12-19T13:05:00",
+      "last_1h_return_pct": 0.288,
       "sample_count": 28,
-      "saved_5min_rows": 18073,
+      "saved_5min_rows": 18155,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     },
     {
       "market": "KRW-ETH",
-      "close": 2119000.0,
-      "last_candle_utc": "2026-12-19T06:15:00",
-      "last_1h_return_pct": 0.522,
+      "close": 2117000.0,
+      "last_candle_utc": "2026-12-19T13:05:00",
+      "last_1h_return_pct": -0.094,
       "sample_count": 28,
-      "saved_5min_rows": 18074,
+      "saved_5min_rows": 18156,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     },
     {
       "market": "KRW-SOL",
-      "close": 81600.0,
-      "last_candle_utc": "2026-12-19T06:15:00",
-      "last_1h_return_pct": 0.555,
+      "close": 81700.0,
+      "last_candle_utc": "2026-12-19T13:05:00",
+      "last_1h_return_pct": 0.061,
       "sample_count": 28,
-      "saved_5min_rows": 18072,
+      "saved_5min_rows": 18154,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     }
   ],
@@ -34,7 +34,7 @@
     {
       "symbol": "TSLA",
       "last_observed_bar": "2026-12-18T15:30:00",
-      "close": 393.425,
+      "close": 393.33,
       "source": "무료 Yahoo: 지연 또는 불완전 가능"
     },
     {
