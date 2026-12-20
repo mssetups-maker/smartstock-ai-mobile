@@ -1,19 +1,14 @@
 {
-  "timestamp_utc": "2026-12-19T06:58:06.759127+00:00",
-  "status": "partial",
-  "new_candidates": 3,
+  "timestamp_utc": "2026-12-20T07:05:26.061651+00:00",
+  "status": "ok",
+  "new_candidates": 0,
   "current_candidates": 3,
-  "tracked_symbols": 5,
+  "tracked_symbols": 6,
   "total_logged": 96,
-  "newly_evaluated_horizons": 7,
+  "newly_evaluated_horizons": 0,
   "evaluated_5": 80,
   "evaluated_21": 31,
-  "errors": [
-    {
-      "symbol": "MSFT",
-      "error": "고가/저가가 잘못된 캔들이 있습니다."
-    }
-  ],
+  "errors": [],
   "by_symbol": {
     "TSLA": [
       {
@@ -159,6 +154,7 @@
       }
     ],
     "AAPL": [],
+    "MSFT": [],
     "QQQ": []
   },
   "note": "기간 종료 전 성적을 미리 계산하지 않습니다. 매수 주문 또는 체결 결과가 아닌 종가 대비 참고 수익률입니다."
