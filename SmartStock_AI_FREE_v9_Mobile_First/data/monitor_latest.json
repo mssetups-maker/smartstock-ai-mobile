@@ -1,32 +1,32 @@
 {
-  "timestamp_utc": "2026-12-27T00:46:54.708032+00:00",
+  "timestamp_utc": "2026-12-27T07:13:30.123752+00:00",
   "mode": "15분 예약 감시 (실시간 아님)",
   "cryptocurrency": [
     {
       "market": "KRW-BTC",
-      "close": 66625000.0,
-      "last_candle_utc": "2026-12-27T00:40:00",
-      "last_1h_return_pct": 0.024,
+      "close": 66712000.0,
+      "last_candle_utc": "2026-12-27T07:05:00",
+      "last_1h_return_pct": 0.262,
       "sample_count": 28,
-      "saved_5min_rows": 20310,
+      "saved_5min_rows": 20387,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     },
     {
       "market": "KRW-ETH",
-      "close": 2134000.0,
-      "last_candle_utc": "2026-12-27T00:40:00",
-      "last_1h_return_pct": 0.047,
+      "close": 2139000.0,
+      "last_candle_utc": "2026-12-27T07:05:00",
+      "last_1h_return_pct": 0.328,
       "sample_count": 28,
-      "saved_5min_rows": 20311,
+      "saved_5min_rows": 20388,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     },
     {
       "market": "KRW-SOL",
-      "close": 80950.0,
-      "last_candle_utc": "2026-12-27T00:40:00",
-      "last_1h_return_pct": -0.123,
+      "close": 81150.0,
+      "last_candle_utc": "2026-12-27T07:05:00",
+      "last_1h_return_pct": 0.247,
       "sample_count": 28,
-      "saved_5min_rows": 20308,
+      "saved_5min_rows": 20385,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     }
   ],
