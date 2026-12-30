@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-29T08:49:56.441171+00:00",
+  "generated_utc": "2026-12-30T08:38:51.616485+00:00",
   "engine": "10.8-strategy-rules-v1",
   "paper_only": true,
   "total_logged": 18,
-  "pending": 2,
-  "settled": 16,
+  "pending": 1,
+  "settled": 17,
   "invalidated": 0,
-  "win_rate_pct": 25.0,
+  "win_rate_pct": 29.41,
   "win_rate_wilson95_pct": [
-    10.2,
-    49.5
+    13.3,
+    53.1
   ],
-  "average_net_return_pct": -2.074,
-  "average_net_after_0_6pct_cost": -2.374,
+  "average_net_return_pct": -0.157,
+  "average_net_after_0_6pct_cost": -0.457,
   "by_strategy": {
     "breakout": {
       "settled": 2,
@@ -25,9 +25,9 @@
       "average_net_pct": -2.398
     },
     "rebound": {
-      "settled": 3,
-      "positive": 1,
-      "average_net_pct": 1.444
+      "settled": 4,
+      "positive": 2,
+      "average_net_pct": 8.712
     }
   },
   "by_symbol": {
@@ -38,9 +38,9 @@
       "positive_rate_pct": 40.0
     },
     "CRWV": {
-      "settled": 1,
-      "pending": 1,
-      "average_net_pct": 10.775,
+      "settled": 2,
+      "pending": 0,
+      "average_net_pct": 20.645,
       "positive_rate_pct": 100.0
     },
     "MSFT": {
@@ -60,7 +60,12 @@
   "assessment": "최소 20건 미만: 성적 판단 유보",
   "limitations": "모의 단일 거래 사례의 단순 평균. 포트폴리오 수익률 아님; 시세 지연/수정/배당/분할/체결오차 주의",
   "new_candidates": 0,
-  "tracked_symbols": 6,
-  "errors": [],
-  "last_checked_day_utc": "2026-12-29"
+  "tracked_symbols": 5,
+  "errors": [
+    {
+      "symbol": "QQQ",
+      "error": "가격 데이터 결측 또는 OHLC 관계 오류; 모의매매 분석 제외"
+    }
+  ],
+  "last_checked_day_utc": "2026-12-30"
 }

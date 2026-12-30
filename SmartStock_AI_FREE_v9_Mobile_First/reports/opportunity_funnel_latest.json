@@ -1,19 +1,19 @@
 {
   "by_symbol": {
     "AAPL": {
-      "bar_date": "2026-12-28",
+      "bar_date": "2026-12-29",
       "classification": "해당 전략 매수 신호 없음",
-      "close": 343.76001,
+      "close": 343.399994,
       "closest_strategy": "pullback",
       "levels": {
-        "atr14": 6.533177,
-        "breakout_gap_pct": 4.58,
-        "ma20": 342.677002,
-        "ma60": 344.329766,
-        "prior_20_day_high": 359.5,
+        "atr14": 6.320092,
+        "breakout_gap_pct": 4.67,
+        "ma20": 342.147002,
+        "ma60": 344.495822,
+        "prior_20_day_high": 359.440002,
         "prior_20_day_low": 323.200012,
-        "pullback_band_high": 347.903544,
-        "pullback_band_low": 338.757096
+        "pullback_band_high": 347.203075,
+        "pullback_band_low": 338.354946
       },
       "observed_candles": 2512,
       "paper_only": true,
@@ -94,21 +94,21 @@
       "version": "10.10-opportunity-funnel-1"
     },
     "CRWV": {
-      "bar_date": "2026-12-28",
+      "bar_date": "2026-12-29",
       "classification": "해당 전략 매수 신호 없음",
-      "close": 57.790001,
-      "closest_strategy": "rebound",
+      "close": 56.459999,
+      "closest_strategy": "breakout",
       "levels": {
-        "atr14": 4.878125,
-        "breakout_gap_pct": 0.5,
-        "ma20": 49.408,
-        "ma60": 56.223167,
+        "atr14": 4.841116,
+        "breakout_gap_pct": 2.87,
+        "ma20": 49.833,
+        "ma60": 55.6705,
         "prior_20_day_high": 58.080002,
         "prior_20_day_low": 39.52,
-        "pullback_band_high": 53.3105,
-        "pullback_band_low": 46.481125
+        "pullback_band_high": 53.705892,
+        "pullback_band_low": 46.92833
       },
-      "observed_candles": 440,
+      "observed_candles": 441,
       "paper_only": true,
       "period_bars": 252,
       "reliability_note": "과거 발생일 수는 독립 체결 거래나 수익률이 아닙니다. 시장 위험, 뉴스/옵션, 실시간 변동은 반영하지 않았습니다.",
@@ -141,18 +141,20 @@
             "20일선 주변의 눌림목": false,
             "RSI 40~72": true,
             "상승 추세(종가>60일선, 20일선>60일선)": false,
-            "양봉/도지(종가>=시가)": true,
-            "전일 종가 대비 상승": true
+            "양봉/도지(종가>=시가)": false,
+            "전일 종가 대비 상승": false
           },
           "historical_count_is_trades": false,
           "is_near_miss": false,
           "last_signal_date": "2026-10-01",
           "missing": [
             "상승 추세(종가>60일선, 20일선>60일선)",
-            "20일선 주변의 눌림목"
+            "20일선 주변의 눌림목",
+            "전일 종가 대비 상승",
+            "양봉/도지(종가>=시가)"
           ],
           "name": "상승 눌림목",
-          "passed": 3,
+          "passed": 1,
           "signal_days_in_lookback": 16,
           "signal_today": false,
           "total": 5
@@ -162,19 +164,22 @@
             "20봉 저점으로부터 0~1.3 ATR": false,
             "5일 이동평균 위": true,
             "RSI 22~56": false,
-            "RSI 전일 대비 개선": true,
-            "양봉/도지(종가>=시가)": true,
-            "전일 종가 대비 상승": true
+            "RSI 전일 대비 개선": false,
+            "양봉/도지(종가>=시가)": false,
+            "전일 종가 대비 상승": false
           },
           "historical_count_is_trades": false,
           "is_near_miss": false,
           "last_signal_date": "2026-11-27",
           "missing": [
             "20봉 저점으로부터 0~1.3 ATR",
+            "전일 종가 대비 상승",
+            "RSI 전일 대비 개선",
+            "양봉/도지(종가>=시가)",
             "RSI 22~56"
           ],
           "name": "단기 반등",
-          "passed": 4,
+          "passed": 1,
           "signal_days_in_lookback": 6,
           "signal_today": false,
           "total": 6
@@ -184,19 +189,19 @@
       "version": "10.10-opportunity-funnel-1"
     },
     "MSFT": {
-      "bar_date": "2026-12-28",
+      "bar_date": "2026-12-29",
       "classification": "해당 전략 매수 신호 없음",
-      "close": 463.730011,
+      "close": 461.839996,
       "closest_strategy": "pullback",
       "levels": {
-        "atr14": 12.997941,
-        "breakout_gap_pct": 7.92,
-        "ma20": 455.175504,
-        "ma60": 499.826169,
-        "prior_20_day_high": 500.470001,
+        "atr14": 12.497373,
+        "breakout_gap_pct": 7.37,
+        "ma20": 453.907503,
+        "ma60": 498.914632,
+        "prior_20_day_high": 495.899994,
         "prior_20_day_low": 418.670013,
-        "pullback_band_high": 465.573856,
-        "pullback_band_low": 447.376739
+        "pullback_band_high": 463.905401,
+        "pullback_band_low": 446.409079
       },
       "observed_candles": 2512,
       "paper_only": true,
@@ -252,7 +257,7 @@
         "rebound": {
           "checks": {
             "20봉 저점으로부터 0~1.3 ATR": false,
-            "5일 이동평균 위": true,
+            "5일 이동평균 위": false,
             "RSI 22~56": true,
             "RSI 전일 대비 개선": false,
             "양봉/도지(종가>=시가)": false,
@@ -265,10 +270,11 @@
             "20봉 저점으로부터 0~1.3 ATR",
             "전일 종가 대비 상승",
             "RSI 전일 대비 개선",
-            "양봉/도지(종가>=시가)"
+            "양봉/도지(종가>=시가)",
+            "5일 이동평균 위"
           ],
           "name": "단기 반등",
-          "passed": 2,
+          "passed": 1,
           "signal_days_in_lookback": 2,
           "signal_today": false,
           "total": 6
@@ -278,19 +284,19 @@
       "version": "10.10-opportunity-funnel-1"
     },
     "NVDA": {
-      "bar_date": "2026-12-28",
+      "bar_date": "2026-12-29",
       "classification": "해당 전략 매수 신호 없음",
-      "close": 141.850006,
-      "closest_strategy": "rebound",
+      "close": 140.110001,
+      "closest_strategy": "pullback",
       "levels": {
-        "atr14": 8.297571,
-        "breakout_gap_pct": 12.6,
-        "ma20": 137.12233,
-        "ma60": 176.246805,
+        "atr14": 7.977744,
+        "breakout_gap_pct": 14.0,
+        "ma20": 136.512501,
+        "ma60": 174.689027,
         "prior_20_day_high": 159.724714,
         "prior_20_day_low": 118.25,
-        "pullback_band_high": 143.760386,
-        "pullback_band_low": 132.143787
+        "pullback_band_high": 142.894696,
+        "pullback_band_low": 131.725854
       },
       "observed_candles": 2512,
       "paper_only": true,
@@ -326,17 +332,19 @@
             "20일선 주변의 눌림목": true,
             "RSI 40~72": true,
             "상승 추세(종가>60일선, 20일선>60일선)": false,
-            "양봉/도지(종가>=시가)": true,
-            "전일 종가 대비 상승": true
+            "양봉/도지(종가>=시가)": false,
+            "전일 종가 대비 상승": false
           },
           "historical_count_is_trades": false,
-          "is_near_miss": true,
+          "is_near_miss": false,
           "last_signal_date": "2026-10-13",
           "missing": [
-            "상승 추세(종가>60일선, 20일선>60일선)"
+            "상승 추세(종가>60일선, 20일선>60일선)",
+            "전일 종가 대비 상승",
+            "양봉/도지(종가>=시가)"
           ],
           "name": "상승 눌림목",
-          "passed": 4,
+          "passed": 2,
           "signal_days_in_lookback": 16,
           "signal_today": false,
           "total": 5
@@ -346,18 +354,21 @@
             "20봉 저점으로부터 0~1.3 ATR": false,
             "5일 이동평균 위": true,
             "RSI 22~56": true,
-            "RSI 전일 대비 개선": true,
-            "양봉/도지(종가>=시가)": true,
-            "전일 종가 대비 상승": true
+            "RSI 전일 대비 개선": false,
+            "양봉/도지(종가>=시가)": false,
+            "전일 종가 대비 상승": false
           },
           "historical_count_is_trades": false,
-          "is_near_miss": true,
+          "is_near_miss": false,
           "last_signal_date": "2026-10-26",
           "missing": [
-            "20봉 저점으로부터 0~1.3 ATR"
+            "20봉 저점으로부터 0~1.3 ATR",
+            "전일 종가 대비 상승",
+            "RSI 전일 대비 개선",
+            "양봉/도지(종가>=시가)"
           ],
           "name": "단기 반등",
-          "passed": 5,
+          "passed": 2,
           "signal_days_in_lookback": 3,
           "signal_today": false,
           "total": 6
@@ -366,112 +377,20 @@
       "symbol": "NVDA",
       "version": "10.10-opportunity-funnel-1"
     },
-    "QQQ": {
-      "bar_date": "2026-12-28",
-      "classification": "해당 전략 매수 신호 없음",
-      "close": 678.669983,
-      "closest_strategy": "rebound",
-      "levels": {
-        "atr14": 15.281651,
-        "breakout_gap_pct": 0.71,
-        "ma20": 657.560233,
-        "ma60": 683.261861,
-        "prior_20_day_high": 683.48999,
-        "prior_20_day_low": 625.248866,
-        "pullback_band_high": 669.785554,
-        "pullback_band_low": 648.391242
-      },
-      "observed_candles": 2512,
-      "paper_only": true,
-      "period_bars": 252,
-      "reliability_note": "과거 발생일 수는 독립 체결 거래나 수익률이 아닙니다. 시장 위험, 뉴스/옵션, 실시간 변동은 반영하지 않았습니다.",
-      "signal_today": false,
-      "source_scope": "완성 일봉 가격·거래량만",
-      "strategies": {
-        "breakout": {
-          "checks": {
-            "RSI 50~85": true,
-            "거래량 >= 직전 20봉 평균의 1.1배": false,
-            "상승 추세(종가>60일선, 20일선>60일선)": false,
-            "직전 20봉 고점 돌파": false
-          },
-          "historical_count_is_trades": false,
-          "is_near_miss": false,
-          "last_signal_date": "2026-09-22",
-          "missing": [
-            "상승 추세(종가>60일선, 20일선>60일선)",
-            "직전 20봉 고점 돌파",
-            "거래량 >= 직전 20봉 평균의 1.1배"
-          ],
-          "name": "상방 돌파",
-          "passed": 1,
-          "signal_days_in_lookback": 3,
-          "signal_today": false,
-          "total": 4
-        },
-        "pullback": {
-          "checks": {
-            "20일선 주변의 눌림목": false,
-            "RSI 40~72": true,
-            "상승 추세(종가>60일선, 20일선>60일선)": false,
-            "양봉/도지(종가>=시가)": true,
-            "전일 종가 대비 상승": false
-          },
-          "historical_count_is_trades": false,
-          "is_near_miss": false,
-          "last_signal_date": "2026-09-17",
-          "missing": [
-            "상승 추세(종가>60일선, 20일선>60일선)",
-            "20일선 주변의 눌림목",
-            "전일 종가 대비 상승"
-          ],
-          "name": "상승 눌림목",
-          "passed": 2,
-          "signal_days_in_lookback": 15,
-          "signal_today": false,
-          "total": 5
-        },
-        "rebound": {
-          "checks": {
-            "20봉 저점으로부터 0~1.3 ATR": false,
-            "5일 이동평균 위": true,
-            "RSI 22~56": true,
-            "RSI 전일 대비 개선": false,
-            "양봉/도지(종가>=시가)": true,
-            "전일 종가 대비 상승": false
-          },
-          "historical_count_is_trades": false,
-          "is_near_miss": false,
-          "last_signal_date": "2026-03-17",
-          "missing": [
-            "20봉 저점으로부터 0~1.3 ATR",
-            "전일 종가 대비 상승",
-            "RSI 전일 대비 개선"
-          ],
-          "name": "단기 반등",
-          "passed": 3,
-          "signal_days_in_lookback": 2,
-          "signal_today": false,
-          "total": 6
-        }
-      },
-      "symbol": "QQQ",
-      "version": "10.10-opportunity-funnel-1"
-    },
     "TSLA": {
-      "bar_date": "2026-12-28",
+      "bar_date": "2026-12-29",
       "classification": "해당 전략 매수 신호 없음",
-      "close": 385.829987,
+      "close": 384.23999,
       "closest_strategy": "pullback",
       "levels": {
-        "atr14": 16.164013,
-        "breakout_gap_pct": 11.58,
-        "ma20": 384.790498,
-        "ma60": 382.003166,
+        "atr14": 15.483013,
+        "breakout_gap_pct": 12.04,
+        "ma20": 383.315997,
+        "ma60": 382.230666,
         "prior_20_day_high": 430.5,
         "prior_20_day_low": 343.600006,
-        "pullback_band_high": 397.721709,
-        "pullback_band_low": 375.09209
+        "pullback_band_high": 395.702407,
+        "pullback_band_low": 374.02619
       },
       "observed_candles": 2512,
       "paper_only": true,
@@ -551,14 +470,19 @@
       "version": "10.10-opportunity-funnel-1"
     }
   },
-  "covered_symbols": 6,
-  "errors": [],
-  "inactive_symbols": 6,
-  "near_miss_symbols": 1,
+  "covered_symbols": 5,
+  "errors": [
+    {
+      "error": "가격 데이터 결측 또는 OHLC 관계 오류; 모의매매 분석 제외",
+      "symbol": "QQQ"
+    }
+  ],
+  "inactive_symbols": 5,
+  "near_miss_symbols": 0,
   "paper_only": true,
   "signal_symbols": 0,
-  "status": "ok",
-  "timestamp_utc": "2026-12-29T08:49:56.441171+00:00",
+  "status": "partial",
+  "timestamp_utc": "2026-12-30T08:38:51.616485+00:00",
   "version": "10.10-opportunity-funnel-1",
   "warning": "후보가 많아지는 것 자체는 정확도 향상이 아닙니다. 규칙 진입 및 보유 기간별 실전 이후 성적을 따로 검증해야 합니다."
 }
