@@ -1,12 +1,12 @@
 {
-  "timestamp_utc": "2026-12-31T08:35:34.733786+00:00",
+  "timestamp_utc": "2027-01-01T08:55:05.618386+00:00",
   "status": "ok",
   "new_candidates": 5,
   "current_candidates": 5,
   "tracked_symbols": 6,
-  "total_logged": 115,
-  "newly_evaluated_horizons": 2,
-  "evaluated_5": 99,
+  "total_logged": 120,
+  "newly_evaluated_horizons": 3,
+  "evaluated_5": 102,
   "evaluated_21": 48,
   "errors": [],
   "by_symbol": {
@@ -21,7 +21,7 @@
         "observed_low": 379.78,
         "observed_low_date": "2026-12-28",
         "confirmed_asof": null,
-        "latest_price": 387.54001,
+        "latest_price": 389.98999,
         "invalidation": 343.60001,
         "reevaluate": null,
         "anchors": [
@@ -38,7 +38,7 @@
             "position": 2505
           }
         ],
-        "entry_trigger": 389.60001,
+        "entry_trigger": 390.5,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",
@@ -57,7 +57,7 @@
         "observed_low": 343.60001,
         "observed_low_date": "2026-12-11",
         "confirmed_asof": null,
-        "latest_price": 387.54001,
+        "latest_price": 389.98999,
         "invalidation": null,
         "reevaluate": 252.23996,
         "anchors": [
@@ -80,7 +80,7 @@
             "position": 2480
           }
         ],
-        "entry_trigger": 389.60001,
+        "entry_trigger": 390.5,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",
@@ -101,7 +101,7 @@
         "observed_low": 133.61,
         "observed_low_date": "2026-12-23",
         "confirmed_asof": null,
-        "latest_price": 136.67,
+        "latest_price": 134.85001,
         "invalidation": 118.25,
         "reevaluate": null,
         "anchors": [
@@ -118,7 +118,7 @@
             "position": 2505
           }
         ],
-        "entry_trigger": 143.14999,
+        "entry_trigger": 140.48,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",
@@ -139,7 +139,7 @@
         "observed_low": 39.52,
         "observed_low_date": "2026-12-14",
         "confirmed_asof": null,
-        "latest_price": 53.82,
+        "latest_price": 51.57,
         "invalidation": null,
         "reevaluate": 7.68,
         "anchors": [
@@ -162,7 +162,7 @@
             "position": 423
           }
         ],
-        "entry_trigger": 60.27,
+        "entry_trigger": 57.46,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "하락 ABC 지그재그 형태: B 고점에서 A 하락폭의 약 0.618~1.618배 C 관찰 구간. 5-3-5 내부 구조 미확인.",
@@ -185,7 +185,7 @@
         "observed_low": 625.24887,
         "observed_low_date": "2026-12-15",
         "confirmed_asof": null,
-        "latest_price": 669.63,
+        "latest_price": 662.52002,
         "invalidation": 605.17385,
         "reevaluate": null,
         "anchors": [
@@ -202,7 +202,7 @@
             "position": 2493
           }
         ],
-        "entry_trigger": 679.33002,
+        "entry_trigger": 677.91998,
         "trigger_description": "다음 완성봉의 종가가 이전 봉 고가를 넘는지 관찰(돌파만으로 매수 승인 아님)",
         "reasons": [
           "상승 1파 뒤 50~78.6% 되돌림 구간. 0파 침범 시 상승 2파 시나리오 무효.",

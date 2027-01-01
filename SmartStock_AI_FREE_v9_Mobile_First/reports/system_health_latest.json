@@ -1,38 +1,38 @@
 {
   "version": "11.2.0",
-  "timestamp_utc": "2026-12-31T08:35:34.733786+00:00",
+  "timestamp_utc": "2027-01-01T08:55:05.618386+00:00",
   "status": "ok",
   "stock_crypto_experiments": 18,
   "stock_sources": {
     "TSLA": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-30 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-31 00:00:00",
+      "rows": 2513
     },
     "NVDA": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-30 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-31 00:00:00",
+      "rows": 2513
     },
     "CRWV": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-30 00:00:00",
-      "rows": 442
+      "last_completed_bar": "2026-12-31 00:00:00",
+      "rows": 443
     },
     "AAPL": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-30 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-31 00:00:00",
+      "rows": 2513
     },
     "MSFT": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-30 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-31 00:00:00",
+      "rows": 2513
     },
     "QQQ": {
       "provider": "Yahoo adjusted daily",
-      "last_completed_bar": "2026-12-30 00:00:00",
-      "rows": 2512
+      "last_completed_bar": "2026-12-31 00:00:00",
+      "rows": 2513
     }
   },
   "stock_symbols_analyzed": 6,
