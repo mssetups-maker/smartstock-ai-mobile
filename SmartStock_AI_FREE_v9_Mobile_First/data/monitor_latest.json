@@ -1,32 +1,32 @@
 {
-  "timestamp_utc": "2027-01-01T23:36:24.254188+00:00",
+  "timestamp_utc": "2027-01-02T06:10:25.036274+00:00",
   "mode": "15분 예약 감시 (실시간 아님)",
   "cryptocurrency": [
     {
       "market": "KRW-BTC",
-      "close": 64196000.0,
-      "last_candle_utc": "2027-01-01T23:30:00",
-      "last_1h_return_pct": -1.027,
+      "close": 63780000.0,
+      "last_candle_utc": "2027-01-02T06:05:00",
+      "last_1h_return_pct": -0.144,
       "sample_count": 28,
-      "saved_5min_rows": 22024,
+      "saved_5min_rows": 22103,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     },
     {
       "market": "KRW-ETH",
-      "close": 2102000.0,
-      "last_candle_utc": "2027-01-01T23:30:00",
-      "last_1h_return_pct": -1.315,
+      "close": 2078000.0,
+      "last_candle_utc": "2027-01-02T06:05:00",
+      "last_1h_return_pct": -0.144,
       "sample_count": 28,
-      "saved_5min_rows": 22025,
+      "saved_5min_rows": 22104,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     },
     {
       "market": "KRW-SOL",
-      "close": 79550.0,
-      "last_candle_utc": "2027-01-01T23:30:00",
-      "last_1h_return_pct": -1.303,
+      "close": 78200.0,
+      "last_candle_utc": "2027-01-02T06:05:00",
+      "last_1h_return_pct": -0.191,
       "sample_count": 28,
-      "saved_5min_rows": 22022,
+      "saved_5min_rows": 22101,
       "intraday_research_status": "연구 검증 완료 — 실거래 모델 미반영"
     }
   ],
@@ -40,7 +40,7 @@
     {
       "symbol": "NVDA",
       "last_observed_bar": "2026-12-31T15:30:00",
-      "close": 134.84,
+      "close": 134.78,
       "source": "무료 Yahoo: 지연 또는 불완전 가능"
     },
     {
